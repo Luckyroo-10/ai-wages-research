@@ -1,0 +1,21 @@
+Jobs in the four AI groups: 830
+
+Average change in pay gap by AI group (percent, each job counted once):
+   period                       group  jobs  mean_change_gap_pct  ci_low  ci_high  median_change_gap_pct  mean_change_p10_pct  mean_change_median_pct  mean_change_p90_pct
+2022-2025 automation-heavy (coworker)   129                -3.79   -5.35    -2.22                  -4.60                13.62                   11.61                 9.79
+2022-2025                      middle   125                -4.89   -6.00    -3.79                  -5.69                13.63                   11.17                 8.73
+2022-2025  assistance-heavy (copilot)   111                -6.23   -7.96    -4.51                  -5.60                14.96                   11.89                 8.72
+2022-2025         little or no AI use   425                -4.23   -5.13    -3.33                  -4.79                15.23                   12.98                10.96
+2022-2024 automation-heavy (coworker)   127                -2.45   -3.99    -0.91                  -2.91                 8.77                    7.38                 6.59
+2022-2024                      middle   123                -2.62   -3.66    -1.59                  -2.91                 8.84                    7.44                 6.21
+2022-2024  assistance-heavy (copilot)   111                -3.55   -5.40    -1.69                  -3.28                10.12                    7.93                 6.58
+2022-2024         little or no AI use   424                -2.83   -3.78    -1.88                  -3.28                11.49                    9.81                 8.43
+
+2022-2025: coworker minus copilot = 2.45 percentage points, Welch t = 2.06, p = 0.040
+2022-2024: coworker minus copilot = 1.09 percentage points, Welch t = 0.89, p = 0.376
+
+Robustness checks, 2022-2025:
+  Rank test (Mann-Whitney), coworker vs copilot: p = 0.086
+  10% trimmed means: coworker -3.97, copilot -5.62, difference 1.65 percentage points
+  Slope: +0.10 automation share -> 0.78 percentage points change in pay gap (robust SE 0.35), p = 0.028, n = 365
+  Spearman rank correlation: 0.104, p = 0.047
