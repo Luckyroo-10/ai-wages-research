@@ -19,3 +19,17 @@ Robustness checks, 2022-2025:
   10% trimmed means: coworker -3.97, copilot -5.62, difference 1.65 percentage points
   Slope: +0.10 automation share -> 0.78 percentage points change in pay gap (robust SE 0.35), p = 0.028, n = 365
   Spearman rank correlation: 0.104, p = 0.047
+
+Jobs left out of the 2022-2025 comparison (no pay gap in 2022 or 2025, mostly capped top wages):
+  automation-heavy (coworker): 1 of 130 (0.8%)
+  middle: 5 of 130 (3.8%)
+  assistance-heavy (copilot): 20 of 131 (15.3%)
+  little or no AI use: 14 of 439 (3.2%)
+
+Check with the 75th / 10th percentile pay gap, 2022-2025 (jobs used = 802):
+  automation-heavy (coworker): 128 jobs, mean change -3.01%
+  middle: 129 jobs, mean change -3.39%
+  assistance-heavy (copilot): 119 jobs, mean change -4.89%
+  little or no AI use: 426 jobs, mean change -3.11%
+  Coworker minus copilot = 1.88 percentage points, Welch p = 0.074
+  Same check on only the 785 jobs in the main comparison: coworker minus copilot = 1.99 percentage points, Welch p = 0.054
