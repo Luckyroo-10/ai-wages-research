@@ -1,0 +1,1113 @@
+OCC_CODE,EP_TITLE,EDUCATION,TIER
+00-0000,"Total, all occupations",—,
+11-0000,  Management occupations,—,
+11-1000,    Top executives,—,
+11-1011,      Chief executives,Bachelor's degree,High skill
+11-1021,      General and operations managers,Bachelor's degree,High skill
+11-2000,"    Advertising, marketing, promotions, public relations, and sales managers",—,
+11-2011,      Advertising and promotions managers,Bachelor's degree,High skill
+11-2020,      Marketing and sales managers,—,
+11-2021,        Marketing managers,Bachelor's degree,High skill
+11-2022,        Sales managers,Bachelor's degree,High skill
+11-2030,      Public relations and fundraising managers,—,
+11-2032,        Public relations managers,Bachelor's degree,High skill
+11-2033,        Fundraising managers,Bachelor's degree,High skill
+11-3000,    Operations specialties managers,—,
+11-3010,      Administrative services and facilities managers,—,
+11-3012,        Administrative services managers,Bachelor's degree,High skill
+11-3013,        Facilities managers,Bachelor's degree,High skill
+11-3021,      Computer and information systems managers,Bachelor's degree,High skill
+11-3031,      Financial managers,Bachelor's degree,High skill
+11-3051,      Industrial production managers,Bachelor's degree,High skill
+11-3061,      Purchasing managers,Bachelor's degree,High skill
+11-3071,"      Transportation, storage, and distribution managers",High school diploma or equivalent,Low skill
+11-3111,      Compensation and benefits managers,Bachelor's degree,High skill
+11-3121,      Human resources managers,Bachelor's degree,High skill
+11-3131,      Training and development managers,Bachelor's degree,High skill
+11-9000,    Other management occupations,—,
+11-9013,"      Farmers, ranchers, and other agricultural managers",High school diploma or equivalent,Low skill
+11-9021,      Construction managers,Bachelor's degree,High skill
+11-9030,      Education and childcare administrators,—,
+11-9031,"        Education and childcare administrators, preschool and daycare",Bachelor's degree,High skill
+11-9032,"        Education administrators, kindergarten through secondary",Master's degree,High skill
+11-9033,"        Education administrators, postsecondary",Master's degree,High skill
+11-9039,"        Education administrators, all other",Bachelor's degree,High skill
+11-9041,      Architectural and engineering managers,Bachelor's degree,High skill
+11-9051,      Food service managers,High school diploma or equivalent,Low skill
+11-9070,      Entertainment and recreation managers,—,
+11-9071,        Gambling managers,High school diploma or equivalent,Low skill
+11-9072,"        Entertainment and recreation managers, except gambling",Bachelor's degree,High skill
+11-9081,      Lodging managers,High school diploma or equivalent,Low skill
+11-9111,      Medical and health services managers,Bachelor's degree,High skill
+11-9121,      Natural sciences managers,Bachelor's degree,High skill
+11-9131,      Postmasters and mail superintendents,High school diploma or equivalent,Low skill
+11-9141,"      Property, real estate, and community association managers",High school diploma or equivalent,Low skill
+11-9151,      Social and community service managers,Bachelor's degree,High skill
+11-9161,      Emergency management directors,Bachelor's degree,High skill
+11-9170,      Personal service managers,—,
+11-9171,        Funeral home managers,Associate's degree,Middle skill
+11-9179,"        Personal service managers, all other",High school diploma or equivalent,Low skill
+11-9199,"      Managers, all other",Bachelor's degree,High skill
+13-0000,  Business and financial operations occupations,—,
+13-1000,    Business operations specialists,—,
+13-1011,"      Agents and business managers of artists, performers, and athletes",Bachelor's degree,High skill
+13-1020,      Buyers and purchasing agents,Bachelor's degree,High skill
+13-1030,"      Claims adjusters, appraisers, examiners, and investigators",—,
+13-1031,"        Claims adjusters, examiners, and investigators",High school diploma or equivalent,Low skill
+13-1032,"        Insurance appraisers, auto damage",Postsecondary nondegree award,Middle skill
+13-1041,      Compliance officers,Bachelor's degree,High skill
+13-1051,      Cost estimators,Bachelor's degree,High skill
+13-1070,      Human resources workers,—,
+13-1071,        Human resources specialists,Bachelor's degree,High skill
+13-1074,        Farm labor contractors,No formal educational credential,Low skill
+13-1075,        Labor relations specialists,Bachelor's degree,High skill
+13-1080,      Logisticians and project management specialists,—,
+13-1081,        Logisticians,Bachelor's degree,High skill
+13-1082,        Project management specialists,Bachelor's degree,High skill
+13-1111,      Management analysts,Bachelor's degree,High skill
+13-1121,"      Meeting, convention, and event planners",Bachelor's degree,High skill
+13-1131,      Fundraisers,Bachelor's degree,High skill
+13-1141,"      Compensation, benefits, and job analysis specialists",Bachelor's degree,High skill
+13-1151,      Training and development specialists,Bachelor's degree,High skill
+13-1161,      Market research analysts and marketing specialists,Bachelor's degree,High skill
+13-1199,"      Business operations specialists, all other",Bachelor's degree,High skill
+13-2000,    Financial specialists,—,
+13-2011,      Accountants and auditors,Bachelor's degree,High skill
+13-2020,      Property appraisers and assessors,Bachelor's degree,High skill
+13-2031,      Budget analysts,Bachelor's degree,High skill
+13-2041,      Credit analysts,Bachelor's degree,High skill
+13-2050,      Financial analysts and advisors,—,
+13-2051,        Financial and investment analysts,Bachelor's degree,High skill
+13-2052,        Personal financial advisors,Bachelor's degree,High skill
+13-2053,        Insurance underwriters,Bachelor's degree,High skill
+13-2054,        Financial risk specialists,Bachelor's degree,High skill
+13-2061,      Financial examiners,Bachelor's degree,High skill
+13-2070,      Credit counselors and loan officers,—,
+13-2071,        Credit counselors,Bachelor's degree,High skill
+13-2072,        Loan officers,Bachelor's degree,High skill
+13-2080,"      Tax examiners, collectors and preparers, and revenue agents",—,
+13-2081,"        Tax examiners and collectors, and revenue agents",Bachelor's degree,High skill
+13-2082,        Tax preparers,High school diploma or equivalent,Low skill
+13-2099,"      Financial specialists, all other",Bachelor's degree,High skill
+15-0000,  Computer and mathematical occupations,—,
+15-1200,    Computer occupations,—,
+15-1210,      Computer and information analysts,—,
+15-1211,        Computer systems analysts,Bachelor's degree,High skill
+15-1212,        Information security analysts,Bachelor's degree,High skill
+15-1221,      Computer and information research scientists,Master's degree,High skill
+15-1230,      Computer support specialists,—,
+15-1231,        Computer network support specialists,Associate's degree,Middle skill
+15-1232,        Computer user support specialists,"Some college, no degree",Middle skill
+15-1240,      Database and network administrators and architects,—,
+15-1241,        Computer network architects,Bachelor's degree,High skill
+15-1242,        Database administrators,Bachelor's degree,High skill
+15-1243,        Database architects,Bachelor's degree,High skill
+15-1244,        Network and computer systems administrators,Bachelor's degree,High skill
+15-1250,"      Software and web developers, programmers, and testers",—,
+15-1251,        Computer programmers,Bachelor's degree,High skill
+15-1252,        Software developers,Bachelor's degree,High skill
+15-1253,        Software quality assurance analysts and testers,Bachelor's degree,High skill
+15-1254,        Web developers,Bachelor's degree,High skill
+15-1255,        Web and digital interface designers,Bachelor's degree,High skill
+15-1299,"      Computer occupations, all other",Bachelor's degree,High skill
+15-2000,    Mathematical science occupations,—,
+15-2011,      Actuaries,Bachelor's degree,High skill
+15-2021,      Mathematicians,Master's degree,High skill
+15-2031,      Operations research analysts,Bachelor's degree,High skill
+15-2041,      Statisticians,Master's degree,High skill
+15-2051,      Data scientists,Bachelor's degree,High skill
+15-2099,"      Mathematical science occupations, all other",Bachelor's degree,High skill
+17-0000,  Architecture and engineering occupations,—,
+17-1000,"    Architects, surveyors, and cartographers",—,
+17-1010,"      Architects, except naval",—,
+17-1011,"        Architects, except landscape and naval",Bachelor's degree,High skill
+17-1012,        Landscape architects,Bachelor's degree,High skill
+17-1020,"      Surveyors, cartographers, and photogrammetrists",—,
+17-1021,        Cartographers and photogrammetrists,Bachelor's degree,High skill
+17-1022,        Surveyors,Bachelor's degree,High skill
+17-2000,    Engineers,—,
+17-2011,      Aerospace engineers,Bachelor's degree,High skill
+17-2021,      Agricultural engineers,Bachelor's degree,High skill
+17-2031,      Bioengineers and biomedical engineers,Bachelor's degree,High skill
+17-2041,      Chemical engineers,Bachelor's degree,High skill
+17-2051,      Civil engineers,Bachelor's degree,High skill
+17-2061,      Computer hardware engineers,Bachelor's degree,High skill
+17-2070,      Electrical and electronics engineers,—,
+17-2071,        Electrical engineers,Bachelor's degree,High skill
+17-2072,"        Electronics engineers, except computer",Bachelor's degree,High skill
+17-2081,      Environmental engineers,Bachelor's degree,High skill
+17-2110,"      Industrial engineers, including health and safety",—,
+17-2111,"        Health and safety engineers, except mining safety engineers and inspectors",Bachelor's degree,High skill
+17-2112,        Industrial engineers,Bachelor's degree,High skill
+17-2121,      Marine engineers and naval architects,Bachelor's degree,High skill
+17-2131,      Materials engineers,Bachelor's degree,High skill
+17-2141,      Mechanical engineers,Bachelor's degree,High skill
+17-2151,"      Mining and geological engineers, including mining safety engineers",Bachelor's degree,High skill
+17-2161,      Nuclear engineers,Bachelor's degree,High skill
+17-2171,      Petroleum engineers,Bachelor's degree,High skill
+17-2199,"      Engineers, all other",Bachelor's degree,High skill
+17-3000,"    Drafters, engineering technicians, and mapping technicians",—,
+17-3010,      Drafters,—,
+17-3011,        Architectural and civil drafters,Associate's degree,Middle skill
+17-3012,        Electrical and electronics drafters,Associate's degree,Middle skill
+17-3013,        Mechanical drafters,Associate's degree,Middle skill
+17-3019,"        Drafters, all other",Associate's degree,Middle skill
+17-3020,"      Engineering technologists and technicians, except drafters",—,
+17-3021,        Aerospace engineering and operations technologists and technicians,Associate's degree,Middle skill
+17-3022,        Civil engineering technologists and technicians,Associate's degree,Middle skill
+17-3023,        Electrical and electronic engineering technologists and technicians,Associate's degree,Middle skill
+17-3024,        Electro-mechanical and mechatronics technologists and technicians,Associate's degree,Middle skill
+17-3025,        Environmental engineering technologists and technicians,Associate's degree,Middle skill
+17-3026,        Industrial engineering technologists and technicians,Associate's degree,Middle skill
+17-3027,        Mechanical engineering technologists and technicians,Associate's degree,Middle skill
+17-3028,        Calibration technologists and technicians,Associate's degree,Middle skill
+17-3029,"        Engineering technologists and technicians, except drafters, all other",Associate's degree,Middle skill
+17-3031,      Surveying and mapping technicians,High school diploma or equivalent,Low skill
+19-0000,"  Life, physical, and social science occupations",—,
+19-1000,    Life scientists,—,
+19-1010,      Agricultural and food scientists,—,
+19-1011,        Animal scientists,Bachelor's degree,High skill
+19-1012,        Food scientists and technologists,Bachelor's degree,High skill
+19-1013,        Soil and plant scientists,Bachelor's degree,High skill
+19-1020,      Biological scientists,—,
+19-1021,        Biochemists and biophysicists,Doctoral or professional degree,High skill
+19-1022,        Microbiologists,Bachelor's degree,High skill
+19-1023,        Zoologists and wildlife biologists,Bachelor's degree,High skill
+19-1029,"        Biological scientists, all other",Bachelor's degree,High skill
+19-1030,      Conservation scientists and foresters,—,
+19-1031,        Conservation scientists,Bachelor's degree,High skill
+19-1032,        Foresters,Bachelor's degree,High skill
+19-1040,      Medical scientists,—,
+19-1041,        Epidemiologists,Master's degree,High skill
+19-1042,"        Medical scientists, except epidemiologists",Doctoral or professional degree,High skill
+19-1099,"      Life scientists, all other",Bachelor's degree,High skill
+19-2000,    Physical scientists,—,
+19-2010,      Astronomers and physicists,—,
+19-2011,        Astronomers,Doctoral or professional degree,High skill
+19-2012,        Physicists,Doctoral or professional degree,High skill
+19-2021,      Atmospheric and space scientists,Bachelor's degree,High skill
+19-2030,      Chemists and materials scientists,—,
+19-2031,        Chemists,Bachelor's degree,High skill
+19-2032,        Materials scientists,Bachelor's degree,High skill
+19-2040,      Environmental scientists and geoscientists,—,
+19-2041,"        Environmental scientists and specialists, including health",Bachelor's degree,High skill
+19-2042,"        Geoscientists, except hydrologists and geographers",Bachelor's degree,High skill
+19-2043,        Hydrologists,Bachelor's degree,High skill
+19-2099,"      Physical scientists, all other",Bachelor's degree,High skill
+19-3000,    Social scientists and related workers,—,
+19-3011,      Economists,Master's degree,High skill
+19-3022,      Survey researchers,Master's degree,High skill
+19-3030,      Psychologists,—,
+19-3032,        Industrial-organizational psychologists,Master's degree,High skill
+19-3033,        Clinical and counseling psychologists,Doctoral or professional degree,High skill
+19-3034,        School psychologists,Master's degree,High skill
+19-3039,"        Psychologists, all other",Master's degree,High skill
+19-3041,      Sociologists,Master's degree,High skill
+19-3051,      Urban and regional planners,Master's degree,High skill
+19-3090,      Miscellaneous social scientists and related workers,—,
+19-3091,        Anthropologists and archeologists,Master's degree,High skill
+19-3092,        Geographers,Bachelor's degree,High skill
+19-3093,        Historians,Master's degree,High skill
+19-3094,        Political scientists,Master's degree,High skill
+19-3099,"        Social scientists and related workers, all other",Bachelor's degree,High skill
+19-4000,"    Life, physical, and social science technicians",—,
+19-4010,      Agricultural and food science technicians,—,
+19-4012,        Agricultural technicians,Associate's degree,Middle skill
+19-4013,        Food science technicians,Associate's degree,Middle skill
+19-4021,      Biological technicians,Bachelor's degree,High skill
+19-4031,      Chemical technicians,Associate's degree,Middle skill
+19-4040,      Environmental science and geoscience technicians,—,
+19-4042,"        Environmental science and protection technicians, including health",Associate's degree,Middle skill
+19-4043,"        Geological technicians, except hydrologic technicians",Associate's degree,Middle skill
+19-4044,        Hydrologic technicians,Associate's degree,Middle skill
+19-4051,      Nuclear technicians,Associate's degree,Middle skill
+19-4061,      Social science research assistants,Bachelor's degree,High skill
+19-4071,      Forest and conservation technicians,Associate's degree,Middle skill
+19-4090,"      Miscellaneous life, physical, and social science technicians",—,
+19-4092,        Forensic science technicians,Bachelor's degree,High skill
+19-4099,"        Life, physical, and social science technicians, all other",Associate's degree,Middle skill
+19-5000,    Occupational health and safety specialists and technicians,—,
+19-5011,      Occupational health and safety specialists,Bachelor's degree,High skill
+19-5012,      Occupational health and safety technicians,High school diploma or equivalent,Low skill
+21-0000,  Community and social service occupations,—,
+21-1000,"    Counselors, social workers, and other community and social service specialists",—,
+21-1010,      Counselors,—,
+21-1012,"        Educational, guidance, and career counselors and advisors",Master's degree,High skill
+21-1013,        Marriage and family therapists,Master's degree,High skill
+21-1015,        Rehabilitation counselors,Master's degree,High skill
+21-1018,"        Substance abuse, behavioral disorder, and mental health counselors",Master's degree,High skill
+21-1019,"        Counselors, all other",Master's degree,High skill
+21-1020,      Social workers,—,
+21-1021,"        Child, family, and school social workers",Bachelor's degree,High skill
+21-1022,        Healthcare social workers,Master's degree,High skill
+21-1023,        Mental health and substance abuse social workers,Master's degree,High skill
+21-1029,"        Social workers, all other",Bachelor's degree,High skill
+21-1090,      Miscellaneous community and social service specialists,—,
+21-1091,        Health education specialists,Bachelor's degree,High skill
+21-1092,        Probation officers and correctional treatment specialists,Bachelor's degree,High skill
+21-1093,        Social and human service assistants,High school diploma or equivalent,Low skill
+21-1094,        Community health workers,High school diploma or equivalent,Low skill
+21-1099,"        Community and social service specialists, all other",Bachelor's degree,High skill
+21-2000,    Religious workers,—,
+21-2011,      Clergy,Bachelor's degree,High skill
+21-2021,"      Directors, religious activities and education",Bachelor's degree,High skill
+21-2099,"      Religious workers, all other",Bachelor's degree,High skill
+23-0000,  Legal occupations,—,
+23-1000,"    Lawyers, judges, and related workers",—,
+23-1010,      Lawyers and judicial law clerks,—,
+23-1011,        Lawyers,Doctoral or professional degree,High skill
+23-1012,        Judicial law clerks,Doctoral or professional degree,High skill
+23-1020,"      Judges, magistrates, and other judicial workers",—,
+23-1021,"        Administrative law judges, adjudicators, and hearing officers",Doctoral or professional degree,High skill
+23-1022,"        Arbitrators, mediators, and conciliators",Bachelor's degree,High skill
+23-1023,"        Judges, magistrate judges, and magistrates",Doctoral or professional degree,High skill
+23-2000,    Legal support workers,—,
+23-2011,      Paralegals and legal assistants,Associate's degree,Middle skill
+23-2090,      Miscellaneous legal support workers,—,
+23-2093,"        Title examiners, abstractors, and searchers",High school diploma or equivalent,Low skill
+23-2099,"        Legal support workers, all other",Associate's degree,Middle skill
+25-0000,  Educational instruction and library occupations,—,
+25-1000,    Postsecondary teachers,—,
+25-1011,"      Business teachers, postsecondary",Doctoral or professional degree,High skill
+25-1020,"      Math and computer science teachers, postsecondary",—,
+25-1021,"        Computer science teachers, postsecondary",Doctoral or professional degree,High skill
+25-1022,"        Mathematical science teachers, postsecondary",Doctoral or professional degree,High skill
+25-1030,"      Engineering and architecture teachers, postsecondary",—,
+25-1031,"        Architecture teachers, postsecondary",Doctoral or professional degree,High skill
+25-1032,"        Engineering teachers, postsecondary",Doctoral or professional degree,High skill
+25-1040,"      Life sciences teachers, postsecondary",—,
+25-1041,"        Agricultural sciences teachers, postsecondary",Doctoral or professional degree,High skill
+25-1042,"        Biological science teachers, postsecondary",Doctoral or professional degree,High skill
+25-1043,"        Forestry and conservation science teachers, postsecondary",Doctoral or professional degree,High skill
+25-1050,"      Physical sciences teachers, postsecondary",—,
+25-1051,"        Atmospheric, earth, marine, and space sciences teachers, postsecondary",Doctoral or professional degree,High skill
+25-1052,"        Chemistry teachers, postsecondary",Doctoral or professional degree,High skill
+25-1053,"        Environmental science teachers, postsecondary",Doctoral or professional degree,High skill
+25-1054,"        Physics teachers, postsecondary",Doctoral or professional degree,High skill
+25-1060,"      Social sciences teachers, postsecondary",—,
+25-1061,"        Anthropology and archeology teachers, postsecondary",Doctoral or professional degree,High skill
+25-1062,"        Area, ethnic, and cultural studies teachers, postsecondary",Doctoral or professional degree,High skill
+25-1063,"        Economics teachers, postsecondary",Doctoral or professional degree,High skill
+25-1064,"        Geography teachers, postsecondary",Doctoral or professional degree,High skill
+25-1065,"        Political science teachers, postsecondary",Doctoral or professional degree,High skill
+25-1066,"        Psychology teachers, postsecondary",Doctoral or professional degree,High skill
+25-1067,"        Sociology teachers, postsecondary",Doctoral or professional degree,High skill
+25-1069,"        Social sciences teachers, postsecondary, all other",Doctoral or professional degree,High skill
+25-1070,"      Health teachers, postsecondary",—,
+25-1071,"        Health specialties teachers, postsecondary",Doctoral or professional degree,High skill
+25-1072,"        Nursing instructors and teachers, postsecondary",Doctoral or professional degree,High skill
+25-1080,"      Education and library science teachers, postsecondary",—,
+25-1081,"        Education teachers, postsecondary",Doctoral or professional degree,High skill
+25-1082,"        Library science teachers, postsecondary",Doctoral or professional degree,High skill
+25-1110,"      Law, criminal justice, and social work teachers, postsecondary",—,
+25-1111,"        Criminal justice and law enforcement teachers, postsecondary",Doctoral or professional degree,High skill
+25-1112,"        Law teachers, postsecondary",Doctoral or professional degree,High skill
+25-1113,"        Social work teachers, postsecondary",Doctoral or professional degree,High skill
+25-1120,"      Arts, communications, history, and humanities teachers, postsecondary",—,
+25-1121,"        Art, drama, and music teachers, postsecondary",Master's degree,High skill
+25-1122,"        Communications teachers, postsecondary",Doctoral or professional degree,High skill
+25-1123,"        English language and literature teachers, postsecondary",Doctoral or professional degree,High skill
+25-1124,"        Foreign language and literature teachers, postsecondary",Doctoral or professional degree,High skill
+25-1125,"        History teachers, postsecondary",Doctoral or professional degree,High skill
+25-1126,"        Philosophy and religion teachers, postsecondary",Doctoral or professional degree,High skill
+25-1190,      Miscellaneous postsecondary teachers,—,
+25-1192,"        Family and consumer sciences teachers, postsecondary",Doctoral or professional degree,High skill
+25-1193,"        Recreation and fitness studies teachers, postsecondary",Doctoral or professional degree,High skill
+25-1194,"        Career/technical education teachers, postsecondary",Bachelor's degree,High skill
+25-1199,"        Postsecondary teachers, all other",Doctoral or professional degree,High skill
+25-2000,"    Preschool, elementary, middle, secondary, and special education teachers",—,
+25-2010,      Preschool and kindergarten teachers,—,
+25-2011,"        Preschool teachers, except special education",Associate's degree,Middle skill
+25-2012,"        Kindergarten teachers, except special education",Bachelor's degree,High skill
+25-2020,      Elementary and middle school teachers,—,
+25-2021,"        Elementary school teachers, except special education",Bachelor's degree,High skill
+25-2022,"        Middle school teachers, except special and career/technical education",Bachelor's degree,High skill
+25-2023,"        Career/technical education teachers, middle school",Bachelor's degree,High skill
+25-2030,      Secondary school teachers,—,
+25-2031,"        Secondary school teachers, except special and career/technical education",Bachelor's degree,High skill
+25-2032,"        Career/technical education teachers, secondary school",Bachelor's degree,High skill
+25-2050,      Special education teachers,—,
+25-2051,"        Special education teachers, preschool",Bachelor's degree,High skill
+25-2052,"        Special education teachers, kindergarten and elementary school",Bachelor's degree,High skill
+25-2057,"        Special education teachers, middle school",Bachelor's degree,High skill
+25-2058,"        Special education teachers, secondary school",Bachelor's degree,High skill
+25-2059,"        Special education teachers, all other",Bachelor's degree,High skill
+25-3000,    Other teachers and instructors,—,
+25-3011,"      Adult basic education, adult secondary education, and english as a second language instructors",Bachelor's degree,High skill
+25-3021,      Self-enrichment teachers,High school diploma or equivalent,Low skill
+25-3031,"      Substitute teachers, short-term",Bachelor's degree,High skill
+25-3041,      Tutors,"Some college, no degree",Middle skill
+25-3099,"      Teachers and instructors, all other",Bachelor's degree,High skill
+25-4000,"    Librarians, curators, and archivists",—,
+25-4010,"      Archivists, curators, and museum technicians",—,
+25-4011,        Archivists,Master's degree,High skill
+25-4012,        Curators,Master's degree,High skill
+25-4013,        Museum technicians and conservators,Bachelor's degree,High skill
+25-4022,      Librarians and media collections specialists,Master's degree,High skill
+25-4031,      Library technicians,Postsecondary nondegree award,Middle skill
+25-9000,    Other educational instruction and library occupations,—,
+25-9021,      Farm and home management educators,Master's degree,High skill
+25-9031,      Instructional coordinators,Master's degree,High skill
+25-9040,      Teaching assistants,—,
+25-9044,"        Teaching assistants, postsecondary",Bachelor's degree,High skill
+25-9045,"        Teaching assistants, except postsecondary","Some college, no degree",Middle skill
+25-9099,"      Educational instruction and library workers, all other",Bachelor's degree,High skill
+27-0000,"  Arts, design, entertainment, sports, and media occupations",—,
+27-1000,    Art and design workers,—,
+27-1010,      Artists and related workers,—,
+27-1011,        Art directors,Bachelor's degree,High skill
+27-1012,        Craft artists,No formal educational credential,Low skill
+27-1013,"        Fine artists, including painters, sculptors, and illustrators",Bachelor's degree,High skill
+27-1014,        Special effects artists and animators,Bachelor's degree,High skill
+27-1019,"        Artists and related workers, all other",No formal educational credential,Low skill
+27-1020,      Designers,—,
+27-1021,        Commercial and industrial designers,Bachelor's degree,High skill
+27-1022,        Fashion designers,Bachelor's degree,High skill
+27-1023,        Floral designers,High school diploma or equivalent,Low skill
+27-1024,        Graphic designers,Bachelor's degree,High skill
+27-1025,        Interior designers,Bachelor's degree,High skill
+27-1026,        Merchandise displayers and window trimmers,High school diploma or equivalent,Low skill
+27-1027,        Set and exhibit designers,Bachelor's degree,High skill
+27-1029,"        Designers, all other",Bachelor's degree,High skill
+27-2000,"    Entertainers and performers, sports and related workers",—,
+27-2010,"      Actors, producers, and directors",—,
+27-2011,        Actors,"Some college, no degree",Middle skill
+27-2012,        Producers and directors,Bachelor's degree,High skill
+27-2020,"      Athletes, coaches, umpires, and related workers",—,
+27-2021,        Athletes and sports competitors,No formal educational credential,Low skill
+27-2022,        Coaches and scouts,Bachelor's degree,High skill
+27-2023,"        Umpires, referees, and other sports officials",High school diploma or equivalent,Low skill
+27-2030,      Dancers and choreographers,—,
+27-2031,        Dancers,No formal educational credential,Low skill
+27-2032,        Choreographers,High school diploma or equivalent,Low skill
+27-2040,"      Musicians, singers, and related workers",—,
+27-2041,        Music directors and composers,Bachelor's degree,High skill
+27-2042,        Musicians and singers,No formal educational credential,Low skill
+27-2090,"      Miscellaneous entertainers and performers, sports and related workers",—,
+27-2091,"        Disc jockeys, except radio",High school diploma or equivalent,Low skill
+27-2099,"        Entertainers and performers, sports and related workers, all other",No formal educational credential,Low skill
+27-3000,    Media and communication workers,—,
+27-3011,      Broadcast announcers and radio disc jockeys,Bachelor's degree,High skill
+27-3023,"      News analysts, reporters, and journalists",Bachelor's degree,High skill
+27-3031,      Public relations specialists,Bachelor's degree,High skill
+27-3040,      Writers and editors,—,
+27-3041,        Editors,Bachelor's degree,High skill
+27-3042,        Technical writers,Bachelor's degree,High skill
+27-3043,        Writers and authors,Bachelor's degree,High skill
+27-3090,      Miscellaneous media and communication workers,—,
+27-3091,        Interpreters and translators,Bachelor's degree,High skill
+27-3092,        Court reporters and simultaneous captioners,Postsecondary nondegree award,Middle skill
+27-3099,"        Media and communication workers, all other",High school diploma or equivalent,Low skill
+27-4000,    Media and communication equipment workers,—,
+27-4010,"      Broadcast, sound, and lighting technicians",—,
+27-4011,        Audio and video technicians,Postsecondary nondegree award,Middle skill
+27-4012,        Broadcast technicians,Associate's degree,Middle skill
+27-4014,        Sound engineering technicians,Postsecondary nondegree award,Middle skill
+27-4015,        Lighting technicians,Postsecondary nondegree award,Middle skill
+27-4021,      Photographers,High school diploma or equivalent,Low skill
+27-4030,"      Television, video, and film camera operators and editors",—,
+27-4031,"        Camera operators, television, video, and film",Bachelor's degree,High skill
+27-4032,        Film and video editors,Bachelor's degree,High skill
+27-4099,"      Media and communication equipment workers, all other",High school diploma or equivalent,Low skill
+29-0000,  Healthcare practitioners and technical occupations,—,
+29-1000,    Healthcare diagnosing or treating practitioners,—,
+29-1011,      Chiropractors,Doctoral or professional degree,High skill
+29-1020,      Dentists,—,
+29-1021,"        Dentists, general",Doctoral or professional degree,High skill
+29-1022,        Oral and maxillofacial surgeons,Doctoral or professional degree,High skill
+29-1023,        Orthodontists,Doctoral or professional degree,High skill
+29-1024,        Prosthodontists,Doctoral or professional degree,High skill
+29-1029,"        Dentists, all other specialists",Doctoral or professional degree,High skill
+29-1031,      Dietitians and nutritionists,Bachelor's degree,High skill
+29-1041,      Optometrists,Doctoral or professional degree,High skill
+29-1051,      Pharmacists,Doctoral or professional degree,High skill
+29-1071,      Physician assistants,Master's degree,High skill
+29-1081,      Podiatrists,Doctoral or professional degree,High skill
+29-1120,      Therapists,—,
+29-1122,        Occupational therapists,Master's degree,High skill
+29-1123,        Physical therapists,Doctoral or professional degree,High skill
+29-1124,        Radiation therapists,Associate's degree,Middle skill
+29-1125,        Recreational therapists,Bachelor's degree,High skill
+29-1126,        Respiratory therapists,Associate's degree,Middle skill
+29-1127,        Speech-language pathologists,Master's degree,High skill
+29-1128,        Exercise physiologists,Bachelor's degree,High skill
+29-1129,"        Therapists, all other",Bachelor's degree,High skill
+29-1131,      Veterinarians,Doctoral or professional degree,High skill
+29-1141,      Registered nurses,Bachelor's degree,High skill
+29-1151,      Nurse anesthetists,Master's degree,High skill
+29-1161,      Nurse midwives,Master's degree,High skill
+29-1171,      Nurse practitioners,Master's degree,High skill
+29-1181,      Audiologists,Doctoral or professional degree,High skill
+29-1210,      Physicians,—,
+29-1211,        Anesthesiologists,Doctoral or professional degree,High skill
+29-1212,        Cardiologists,Doctoral or professional degree,High skill
+29-1213,        Dermatologists,Doctoral or professional degree,High skill
+29-1214,        Emergency medicine physicians,Doctoral or professional degree,High skill
+29-1215,        Family medicine physicians,Doctoral or professional degree,High skill
+29-1216,        General internal medicine physicians,Doctoral or professional degree,High skill
+29-1217,        Neurologists,Doctoral or professional degree,High skill
+29-1218,        Obstetricians and gynecologists,Doctoral or professional degree,High skill
+29-1221,"        Pediatricians, general",Doctoral or professional degree,High skill
+29-1222,"        Physicians, pathologists",Doctoral or professional degree,High skill
+29-1223,        Psychiatrists,Doctoral or professional degree,High skill
+29-1224,        Radiologists,Doctoral or professional degree,High skill
+29-1229,"        Physicians, all other",Doctoral or professional degree,High skill
+29-1240,      Surgeons,—,
+29-1241,"        Ophthalmologists, except pediatric",Doctoral or professional degree,High skill
+29-1242,"        Orthopedic surgeons, except pediatric",Doctoral or professional degree,High skill
+29-1243,        Pediatric surgeons,Doctoral or professional degree,High skill
+29-1249,"        Surgeons, all other",Doctoral or professional degree,High skill
+29-1290,      Miscellaneous healthcare diagnosing or treating practitioners,—,
+29-1291,        Acupuncturists,Master's degree,High skill
+29-1292,        Dental hygienists,Associate's degree,Middle skill
+29-1299,"        Healthcare diagnosing or treating practitioners, all other",Master's degree,High skill
+29-2000,    Health technologists and technicians,—,
+29-2010,      Clinical laboratory technologists and technicians,Bachelor's degree,High skill
+29-2030,      Diagnostic related technologists and technicians,—,
+29-2031,        Cardiovascular technologists and technicians,Associate's degree,Middle skill
+29-2032,        Diagnostic medical sonographers,Associate's degree,Middle skill
+29-2033,        Nuclear medicine technologists,Associate's degree,Middle skill
+29-2034,        Radiologic technologists and technicians,Associate's degree,Middle skill
+29-2035,        Magnetic resonance imaging technologists,Associate's degree,Middle skill
+29-2036,        Medical dosimetrists,Bachelor's degree,High skill
+29-2040,      Emergency medical technicians and paramedics,—,
+29-2042,        Emergency medical technicians,Postsecondary nondegree award,Middle skill
+29-2043,        Paramedics,Postsecondary nondegree award,Middle skill
+29-2050,      Health practitioner support technologists and technicians,—,
+29-2051,        Dietetic technicians,Associate's degree,Middle skill
+29-2052,        Pharmacy technicians,High school diploma or equivalent,Low skill
+29-2053,        Psychiatric technicians,Postsecondary nondegree award,Middle skill
+29-2055,        Surgical technologists,Postsecondary nondegree award,Middle skill
+29-2056,        Veterinary technologists and technicians,Associate's degree,Middle skill
+29-2057,        Ophthalmic medical technicians,Postsecondary nondegree award,Middle skill
+29-2061,      Licensed practical and licensed vocational nurses,Postsecondary nondegree award,Middle skill
+29-2072,      Medical records specialists,Postsecondary nondegree award,Middle skill
+29-2081,"      Opticians, dispensing",High school diploma or equivalent,Low skill
+29-2090,      Miscellaneous health technologists and technicians,—,
+29-2091,        Orthotists and prosthetists,Master's degree,High skill
+29-2092,        Hearing aid specialists,High school diploma or equivalent,Low skill
+29-2099,"        Health technologists and technicians, all other",Postsecondary nondegree award,Middle skill
+29-9000,    Other healthcare practitioners and technical occupations,—,
+29-9021,      Health information technologists and medical registrars,Associate's degree,Middle skill
+29-9090,      Miscellaneous health practitioners and technical workers,—,
+29-9091,        Athletic trainers,Master's degree,High skill
+29-9092,        Genetic counselors,Master's degree,High skill
+29-9093,        Surgical assistants,Postsecondary nondegree award,Middle skill
+29-9099,"        Healthcare practitioners and technical workers, all other",Postsecondary nondegree award,Middle skill
+31-0000,  Healthcare support occupations,—,
+31-1100,"    Home health and personal care aides; and nursing assistants, orderlies, and psychiatric aides",—,
+31-1120,      Home health and personal care aides,High school diploma or equivalent,Low skill
+31-1130,"      Nursing assistants, orderlies, and psychiatric aides",—,
+31-1131,        Nursing assistants,Postsecondary nondegree award,Middle skill
+31-1132,        Orderlies,High school diploma or equivalent,Low skill
+31-1133,        Psychiatric aides,High school diploma or equivalent,Low skill
+31-2000,    Occupational therapy and physical therapist assistants and aides,—,
+31-2010,      Occupational therapy assistants and aides,—,
+31-2011,        Occupational therapy assistants,Associate's degree,Middle skill
+31-2012,        Occupational therapy aides,High school diploma or equivalent,Low skill
+31-2020,      Physical therapist assistants and aides,—,
+31-2021,        Physical therapist assistants,Associate's degree,Middle skill
+31-2022,        Physical therapist aides,High school diploma or equivalent,Low skill
+31-9000,    Other healthcare support occupations,—,
+31-9011,      Massage therapists,Postsecondary nondegree award,Middle skill
+31-9090,      Miscellaneous healthcare support occupations,—,
+31-9091,        Dental assistants,Postsecondary nondegree award,Middle skill
+31-9092,        Medical assistants,Postsecondary nondegree award,Middle skill
+31-9093,        Medical equipment preparers,High school diploma or equivalent,Low skill
+31-9094,        Medical transcriptionists,Postsecondary nondegree award,Middle skill
+31-9095,        Pharmacy aides,High school diploma or equivalent,Low skill
+31-9096,        Veterinary assistants and laboratory animal caretakers,High school diploma or equivalent,Low skill
+31-9097,        Phlebotomists,Postsecondary nondegree award,Middle skill
+31-9099,"        Healthcare support workers, all other",High school diploma or equivalent,Low skill
+33-0000,  Protective service occupations,—,
+33-1000,    Supervisors of protective service workers,—,
+33-1010,      First-line supervisors of law enforcement workers,—,
+33-1011,        First-line supervisors of correctional officers,High school diploma or equivalent,Low skill
+33-1012,        First-line supervisors of police and detectives,High school diploma or equivalent,Low skill
+33-1021,      First-line supervisors of firefighting and prevention workers,Postsecondary nondegree award,Middle skill
+33-1090,"      Miscellaneous first-line supervisors, protective service workers",—,
+33-1091,        First-line supervisors of security workers,High school diploma or equivalent,Low skill
+33-1099,"        First-line supervisors of protective service workers, all other",High school diploma or equivalent,Low skill
+33-2000,    Firefighting and prevention workers,—,
+33-2011,      Firefighters,Postsecondary nondegree award,Middle skill
+33-2020,      Fire inspectors,—,
+33-2021,        Fire inspectors and investigators,Postsecondary nondegree award,Middle skill
+33-2022,        Forest fire inspectors and prevention specialists,High school diploma or equivalent,Low skill
+33-3000,    Law enforcement workers,—,
+33-3010,"      Bailiffs, correctional officers, and jailers",—,
+33-3011,        Bailiffs,High school diploma or equivalent,Low skill
+33-3012,        Correctional officers and jailers,High school diploma or equivalent,Low skill
+33-3021,      Detectives and criminal investigators,High school diploma or equivalent,Low skill
+33-3031,      Fish and game wardens,Bachelor's degree,High skill
+33-3041,      Parking enforcement workers,High school diploma or equivalent,Low skill
+33-3050,      Police officers,—,
+33-3051,        Police and sheriff's patrol officers,High school diploma or equivalent,Low skill
+33-3052,        Transit and railroad police,High school diploma or equivalent,Low skill
+33-9000,    Other protective service workers,—,
+33-9011,      Animal control workers,High school diploma or equivalent,Low skill
+33-9021,      Private detectives and investigators,High school diploma or equivalent,Low skill
+33-9030,      Security guards and gambling surveillance officers,—,
+33-9031,        Gambling surveillance officers and gambling investigators,High school diploma or equivalent,Low skill
+33-9032,        Security guards,High school diploma or equivalent,Low skill
+33-9090,      Miscellaneous protective service workers,—,
+33-9091,        Crossing guards and flaggers,No formal educational credential,Low skill
+33-9092,"        Lifeguards, ski patrol, and other recreational protective service workers",No formal educational credential,Low skill
+33-9093,        Transportation security screeners,High school diploma or equivalent,Low skill
+33-9094,        School bus monitors,High school diploma or equivalent,Low skill
+33-9099,"        Protective service workers, all other",High school diploma or equivalent,Low skill
+35-0000,  Food preparation and serving related occupations,—,
+35-1000,    Supervisors of food preparation and serving workers,—,
+35-1011,      Chefs and head cooks,High school diploma or equivalent,Low skill
+35-1012,      First-line supervisors of food preparation and serving workers,High school diploma or equivalent,Low skill
+35-2000,    Cooks and food preparation workers,—,
+35-2010,      Cooks,—,
+35-2011,"        Cooks, fast food",No formal educational credential,Low skill
+35-2012,"        Cooks, institution and cafeteria",No formal educational credential,Low skill
+35-2013,"        Cooks, private household",Postsecondary nondegree award,Middle skill
+35-2014,"        Cooks, restaurant",No formal educational credential,Low skill
+35-2015,"        Cooks, short order",No formal educational credential,Low skill
+35-2019,"        Cooks, all other",No formal educational credential,Low skill
+35-2021,      Food preparation workers,No formal educational credential,Low skill
+35-3000,    Food and beverage serving workers,—,
+35-3011,      Bartenders,No formal educational credential,Low skill
+35-3023,      Fast food and counter workers,No formal educational credential,Low skill
+35-3031,      Waiters and waitresses,No formal educational credential,Low skill
+35-3041,"      Food servers, nonrestaurant",No formal educational credential,Low skill
+35-9000,    Other food preparation and serving related workers,—,
+35-9011,      Dining room and cafeteria attendants and bartender helpers,No formal educational credential,Low skill
+35-9021,      Dishwashers,No formal educational credential,Low skill
+35-9031,"      Hosts and hostesses, restaurant, lounge, and coffee shop",No formal educational credential,Low skill
+35-9099,"      Food preparation and serving related workers, all other",No formal educational credential,Low skill
+37-0000,  Building and grounds cleaning and maintenance occupations,—,
+37-1000,    Supervisors of building and grounds cleaning and maintenance workers,—,
+37-1011,      First-line supervisors of housekeeping and janitorial workers,High school diploma or equivalent,Low skill
+37-1012,"      First-line supervisors of landscaping, lawn service, and groundskeeping workers",High school diploma or equivalent,Low skill
+37-2000,    Building cleaning and pest control workers,—,
+37-2010,      Building cleaning workers,—,
+37-2011,"        Janitors and cleaners, except maids and housekeeping cleaners",No formal educational credential,Low skill
+37-2012,        Maids and housekeeping cleaners,No formal educational credential,Low skill
+37-2019,"        Building cleaning workers, all other",No formal educational credential,Low skill
+37-2021,      Pest control workers,High school diploma or equivalent,Low skill
+37-3000,    Grounds maintenance workers,—,
+37-3011,      Landscaping and groundskeeping workers,No formal educational credential,Low skill
+37-3012,"      Pesticide handlers, sprayers, and applicators, vegetation",High school diploma or equivalent,Low skill
+37-3013,      Tree trimmers and pruners,High school diploma or equivalent,Low skill
+37-3019,"      Grounds maintenance workers, all other",No formal educational credential,Low skill
+39-0000,  Personal care and service occupations,—,
+39-1000,    Supervisors of personal care and service workers,—,
+39-1010,      First-line supervisors of entertainment and recreation workers,—,
+39-1013,        First-line supervisors of gambling services workers,High school diploma or equivalent,Low skill
+39-1014,"        First-line supervisors of entertainment and recreation workers, except gambling services",High school diploma or equivalent,Low skill
+39-1022,      First-line supervisors of personal service workers,High school diploma or equivalent,Low skill
+39-2000,    Animal care and service workers,—,
+39-2011,      Animal trainers,High school diploma or equivalent,Low skill
+39-2021,      Animal caretakers,High school diploma or equivalent,Low skill
+39-3000,    Entertainment attendants and related workers,—,
+39-3010,      Gambling services workers,—,
+39-3011,        Gambling dealers,High school diploma or equivalent,Low skill
+39-3012,        Gambling and sports book writers and runners,High school diploma or equivalent,Low skill
+39-3019,"        Gambling service workers, all other",High school diploma or equivalent,Low skill
+39-3021,      Motion picture projectionists,No formal educational credential,Low skill
+39-3031,"      Ushers, lobby attendants, and ticket takers",No formal educational credential,Low skill
+39-3090,      Miscellaneous entertainment attendants and related workers,—,
+39-3091,        Amusement and recreation attendants,No formal educational credential,Low skill
+39-3092,        Costume attendants,High school diploma or equivalent,Low skill
+39-3093,"        Locker room, coatroom, and dressing room attendants",High school diploma or equivalent,Low skill
+39-3099,"        Entertainment attendants and related workers, all other",High school diploma or equivalent,Low skill
+39-4000,    Funeral service workers,—,
+39-4010,      Embalmers and crematory operators,—,
+39-4011,        Embalmers,Associate's degree,Middle skill
+39-4012,        Crematory operators,High school diploma or equivalent,Low skill
+39-4021,      Funeral attendants,High school diploma or equivalent,Low skill
+39-4031,"      Morticians, undertakers, and funeral arrangers",Associate's degree,Middle skill
+39-5000,    Personal appearance workers,—,
+39-5010,"      Barbers, hairdressers, hairstylists and cosmetologists",—,
+39-5011,        Barbers,Postsecondary nondegree award,Middle skill
+39-5012,"        Hairdressers, hairstylists, and cosmetologists",Postsecondary nondegree award,Middle skill
+39-5090,      Miscellaneous personal appearance workers,—,
+39-5091,"        Makeup artists, theatrical and performance",Postsecondary nondegree award,Middle skill
+39-5092,        Manicurists and pedicurists,Postsecondary nondegree award,Middle skill
+39-5093,        Shampooers,No formal educational credential,Low skill
+39-5094,        Skincare specialists,Postsecondary nondegree award,Middle skill
+39-6000,"    Baggage porters, bellhops, and concierges",—,
+39-6011,      Baggage porters and bellhops,High school diploma or equivalent,Low skill
+39-6012,      Concierges,High school diploma or equivalent,Low skill
+39-7000,    Tour and travel guides,—,
+39-7010,      Tour and travel guides,High school diploma or equivalent,Low skill
+39-9000,    Other personal care and service workers,—,
+39-9011,      Childcare workers,High school diploma or equivalent,Low skill
+39-9030,      Recreation and fitness workers,—,
+39-9031,        Exercise trainers and group fitness instructors,High school diploma or equivalent,Low skill
+39-9032,        Recreation workers,High school diploma or equivalent,Low skill
+39-9041,      Residential advisors,High school diploma or equivalent,Low skill
+39-9099,"      Personal care and service workers, all other",High school diploma or equivalent,Low skill
+41-0000,  Sales and related occupations,—,
+41-1000,    Supervisors of sales workers,—,
+41-1011,      First-line supervisors of retail sales workers,High school diploma or equivalent,Low skill
+41-1012,      First-line supervisors of non-retail sales workers,High school diploma or equivalent,Low skill
+41-2000,    Retail sales workers,—,
+41-2010,      Cashiers,—,
+41-2011,        Cashiers,No formal educational credential,Low skill
+41-2012,        Gambling change persons and booth cashiers,No formal educational credential,Low skill
+41-2020,      Counter and rental clerks and parts salespersons,—,
+41-2021,        Counter and rental clerks,No formal educational credential,Low skill
+41-2022,        Parts salespersons,No formal educational credential,Low skill
+41-2031,      Retail salespersons,No formal educational credential,Low skill
+41-3000,"    Sales representatives, services",—,
+41-3011,      Advertising sales agents,High school diploma or equivalent,Low skill
+41-3021,      Insurance sales agents,High school diploma or equivalent,Low skill
+41-3031,"      Securities, commodities, and financial services sales agents",Bachelor's degree,High skill
+41-3041,      Travel agents,High school diploma or equivalent,Low skill
+41-3091,"      Sales representatives of services, except advertising, insurance, financial services, and travel",High school diploma or equivalent,Low skill
+41-4000,"    Sales representatives, wholesale and manufacturing",—,
+41-4011,"      Sales representatives, wholesale and manufacturing, technical and scientific products",Bachelor's degree,High skill
+41-4012,"      Sales representatives, wholesale and manufacturing, except technical and scientific products",High school diploma or equivalent,Low skill
+41-9000,    Other sales and related workers,—,
+41-9010,"      Models, demonstrators, and product promoters",—,
+41-9011,        Demonstrators and product promoters,No formal educational credential,Low skill
+41-9012,        Models,No formal educational credential,Low skill
+41-9020,      Real estate brokers and sales agents,—,
+41-9021,        Real estate brokers,High school diploma or equivalent,Low skill
+41-9022,        Real estate sales agents,High school diploma or equivalent,Low skill
+41-9031,      Sales engineers,Bachelor's degree,High skill
+41-9041,      Telemarketers,No formal educational credential,Low skill
+41-9090,      Miscellaneous sales and related workers,—,
+41-9091,"        Door-to-door sales workers, news and street vendors, and related workers",No formal educational credential,Low skill
+41-9099,"        Sales and related workers, all other",High school diploma or equivalent,Low skill
+43-0000,  Office and administrative support occupations,—,
+43-1000,    Supervisors of office and administrative support workers,—,
+43-1011,      First-line supervisors of office and administrative support workers,High school diploma or equivalent,Low skill
+43-2000,    Communications equipment operators,—,
+43-2011,"      Switchboard operators, including answering service",High school diploma or equivalent,Low skill
+43-2021,      Telephone operators,High school diploma or equivalent,Low skill
+43-2099,"      Communications equipment operators, all other",High school diploma or equivalent,Low skill
+43-3000,    Financial clerks,—,
+43-3011,      Bill and account collectors,High school diploma or equivalent,Low skill
+43-3021,      Billing and posting clerks,High school diploma or equivalent,Low skill
+43-3031,"      Bookkeeping, accounting, and auditing clerks","Some college, no degree",Middle skill
+43-3041,      Gambling cage workers,High school diploma or equivalent,Low skill
+43-3051,      Payroll and timekeeping clerks,High school diploma or equivalent,Low skill
+43-3061,      Procurement clerks,High school diploma or equivalent,Low skill
+43-3071,      Tellers,High school diploma or equivalent,Low skill
+43-3099,"      Financial clerks, all other",High school diploma or equivalent,Low skill
+43-4000,    Information and record clerks,—,
+43-4011,      Brokerage clerks,High school diploma or equivalent,Low skill
+43-4021,      Correspondence clerks,High school diploma or equivalent,Low skill
+43-4031,"      Court, municipal, and license clerks",High school diploma or equivalent,Low skill
+43-4041,"      Credit authorizers, checkers, and clerks",High school diploma or equivalent,Low skill
+43-4051,      Customer service representatives,High school diploma or equivalent,Low skill
+43-4061,"      Eligibility interviewers, government programs",High school diploma or equivalent,Low skill
+43-4071,      File clerks,High school diploma or equivalent,Low skill
+43-4081,"      Hotel, motel, and resort desk clerks",High school diploma or equivalent,Low skill
+43-4111,"      Interviewers, except eligibility and loan",High school diploma or equivalent,Low skill
+43-4121,"      Library assistants, clerical",High school diploma or equivalent,Low skill
+43-4131,      Loan interviewers and clerks,High school diploma or equivalent,Low skill
+43-4141,      New accounts clerks,High school diploma or equivalent,Low skill
+43-4151,      Order clerks,"Some college, no degree",Middle skill
+43-4161,"      Human resources assistants, except payroll and timekeeping",Associate's degree,Middle skill
+43-4171,      Receptionists and information clerks,High school diploma or equivalent,Low skill
+43-4181,      Reservation and transportation ticket agents and travel clerks,High school diploma or equivalent,Low skill
+43-4199,"      Information and record clerks, all other",High school diploma or equivalent,Low skill
+43-5000,"    Material recording, scheduling, dispatching, and distributing workers",—,
+43-5011,      Cargo and freight agents,High school diploma or equivalent,Low skill
+43-5021,      Couriers and messengers,High school diploma or equivalent,Low skill
+43-5030,      Dispatchers,—,
+43-5031,        Public safety telecommunicators,High school diploma or equivalent,Low skill
+43-5032,"        Dispatchers, except police, fire, and ambulance",High school diploma or equivalent,Low skill
+43-5041,"      Meter readers, utilities",High school diploma or equivalent,Low skill
+43-5050,      Postal service workers,—,
+43-5051,        Postal service clerks,No formal educational credential,Low skill
+43-5052,        Postal service mail carriers,No formal educational credential,Low skill
+43-5053,"        Postal service mail sorters, processors, and processing machine operators",No formal educational credential,Low skill
+43-5061,"      Production, planning, and expediting clerks",High school diploma or equivalent,Low skill
+43-5071,"      Shipping, receiving, and inventory clerks",High school diploma or equivalent,Low skill
+43-5111,"      Weighers, measurers, checkers, and samplers, recordkeeping",High school diploma or equivalent,Low skill
+43-6000,    Secretaries and administrative assistants,—,
+43-6011,      Executive secretaries and executive administrative assistants,High school diploma or equivalent,Low skill
+43-6012,      Legal secretaries and administrative assistants,High school diploma or equivalent,Low skill
+43-6013,      Medical secretaries and administrative assistants,High school diploma or equivalent,Low skill
+43-6014,"      Secretaries and administrative assistants, except legal, medical, and executive",High school diploma or equivalent,Low skill
+43-9000,    Other office and administrative support workers,—,
+43-9020,      Data entry and information processing workers,—,
+43-9021,        Data entry keyers,High school diploma or equivalent,Low skill
+43-9022,        Word processors and typists,High school diploma or equivalent,Low skill
+43-9031,      Desktop publishers,Associate's degree,Middle skill
+43-9041,      Insurance claims and policy processing clerks,High school diploma or equivalent,Low skill
+43-9051,"      Mail clerks and mail machine operators, except postal service",High school diploma or equivalent,Low skill
+43-9061,"      Office clerks, general",High school diploma or equivalent,Low skill
+43-9071,"      Office machine operators, except computer",High school diploma or equivalent,Low skill
+43-9081,      Proofreaders and copy markers,Bachelor's degree,High skill
+43-9111,      Statistical assistants,Bachelor's degree,High skill
+43-9199,"      Office and administrative support workers, all other",High school diploma or equivalent,Low skill
+45-0000,"  Farming, fishing, and forestry occupations",—,
+45-1000,"    Supervisors of farming, fishing, and forestry workers",—,
+45-1011,"      First-line supervisors of farming, fishing, and forestry workers",High school diploma or equivalent,Low skill
+45-2000,    Agricultural workers,—,
+45-2011,      Agricultural inspectors,Bachelor's degree,High skill
+45-2021,      Animal breeders,High school diploma or equivalent,Low skill
+45-2041,"      Graders and sorters, agricultural products",No formal educational credential,Low skill
+45-2090,      Miscellaneous agricultural workers,—,
+45-2091,        Agricultural equipment operators,No formal educational credential,Low skill
+45-2092,"        Farmworkers and laborers, crop, nursery, and greenhouse",No formal educational credential,Low skill
+45-2093,"        Farmworkers, farm, ranch, and aquacultural animals",No formal educational credential,Low skill
+45-2099,"        Agricultural workers, all other",No formal educational credential,Low skill
+45-3000,    Fishing and hunting workers,—,
+45-3031,      Fishing and hunting workers,No formal educational credential,Low skill
+45-4000,"    Forest, conservation, and logging workers",—,
+45-4011,      Forest and conservation workers,High school diploma or equivalent,Low skill
+45-4020,      Logging workers,—,
+45-4021,        Fallers,High school diploma or equivalent,Low skill
+45-4022,        Logging equipment operators,High school diploma or equivalent,Low skill
+45-4023,        Log graders and scalers,High school diploma or equivalent,Low skill
+45-4029,"        Logging workers, all other",High school diploma or equivalent,Low skill
+47-0000,  Construction and extraction occupations,—,
+47-1000,    Supervisors of construction and extraction workers,—,
+47-1011,      First-line supervisors of construction trades and extraction workers,High school diploma or equivalent,Low skill
+47-2000,    Construction trades workers,—,
+47-2011,      Boilermakers,High school diploma or equivalent,Low skill
+47-2020,"      Brickmasons, blockmasons, and stonemasons",—,
+47-2021,        Brickmasons and blockmasons,High school diploma or equivalent,Low skill
+47-2022,        Stonemasons,High school diploma or equivalent,Low skill
+47-2031,      Carpenters,High school diploma or equivalent,Low skill
+47-2040,"      Carpet, floor, and tile installers and finishers",—,
+47-2041,        Carpet installers,No formal educational credential,Low skill
+47-2042,"        Floor layers, except carpet, wood, and hard tiles",No formal educational credential,Low skill
+47-2043,        Floor sanders and finishers,No formal educational credential,Low skill
+47-2044,        Tile and stone setters,No formal educational credential,Low skill
+47-2050,"      Cement masons, concrete finishers, and terrazzo workers",—,
+47-2051,        Cement masons and concrete finishers,No formal educational credential,Low skill
+47-2053,        Terrazzo workers and finishers,High school diploma or equivalent,Low skill
+47-2061,      Construction laborers,No formal educational credential,Low skill
+47-2070,      Construction equipment operators,—,
+47-2071,"        Paving, surfacing, and tamping equipment operators",High school diploma or equivalent,Low skill
+47-2072,        Pile driver operators,High school diploma or equivalent,Low skill
+47-2073,        Operating engineers and other construction equipment operators,High school diploma or equivalent,Low skill
+47-2080,"      Drywall installers, ceiling tile installers, and tapers",—,
+47-2081,        Drywall and ceiling tile installers,No formal educational credential,Low skill
+47-2082,        Tapers,No formal educational credential,Low skill
+47-2111,      Electricians,High school diploma or equivalent,Low skill
+47-2121,      Glaziers,High school diploma or equivalent,Low skill
+47-2130,      Insulation workers,—,
+47-2131,"        Insulation workers, floor, ceiling, and wall",No formal educational credential,Low skill
+47-2132,"        Insulation workers, mechanical",High school diploma or equivalent,Low skill
+47-2140,      Painters and paperhangers,—,
+47-2141,"        Painters, construction and maintenance",No formal educational credential,Low skill
+47-2142,        Paperhangers,No formal educational credential,Low skill
+47-2150,"      Pipelayers, plumbers, pipefitters, and steamfitters",—,
+47-2151,        Pipelayers,No formal educational credential,Low skill
+47-2152,"        Plumbers, pipefitters, and steamfitters",High school diploma or equivalent,Low skill
+47-2161,      Plasterers and stucco masons,No formal educational credential,Low skill
+47-2171,      Reinforcing iron and rebar workers,High school diploma or equivalent,Low skill
+47-2181,      Roofers,No formal educational credential,Low skill
+47-2211,      Sheet metal workers,High school diploma or equivalent,Low skill
+47-2221,      Structural iron and steel workers,High school diploma or equivalent,Low skill
+47-2231,      Solar photovoltaic installers,High school diploma or equivalent,Low skill
+47-3000,"    Helpers, construction trades",—,
+47-3011,"      Helpers--brickmasons, blockmasons, stonemasons, and tile and marble setters",No formal educational credential,Low skill
+47-3012,      Helpers--carpenters,No formal educational credential,Low skill
+47-3013,      Helpers--electricians,High school diploma or equivalent,Low skill
+47-3014,"      Helpers--painters, paperhangers, plasterers, and stucco masons",No formal educational credential,Low skill
+47-3015,"      Helpers--pipelayers, plumbers, pipefitters, and steamfitters",High school diploma or equivalent,Low skill
+47-3016,      Helpers--roofers,No formal educational credential,Low skill
+47-3019,"      Helpers, construction trades, all other",No formal educational credential,Low skill
+47-4000,    Other construction and related workers,—,
+47-4011,      Construction and building inspectors,High school diploma or equivalent,Low skill
+47-4021,      Elevator and escalator installers and repairers,High school diploma or equivalent,Low skill
+47-4031,      Fence erectors,No formal educational credential,Low skill
+47-4041,      Hazardous materials removal workers,High school diploma or equivalent,Low skill
+47-4051,      Highway maintenance workers,High school diploma or equivalent,Low skill
+47-4061,      Rail-track laying and maintenance equipment operators,High school diploma or equivalent,Low skill
+47-4071,      Septic tank servicers and sewer pipe cleaners,High school diploma or equivalent,Low skill
+47-4090,      Miscellaneous construction and related workers,High school diploma or equivalent,Low skill
+47-5000,    Extraction workers,—,
+47-5010,"      Derrick, rotary drill, and service unit operators, oil and gas",—,
+47-5011,"        Derrick operators, oil and gas",No formal educational credential,Low skill
+47-5012,"        Rotary drill operators, oil and gas",No formal educational credential,Low skill
+47-5013,"        Service unit operators, oil and gas",No formal educational credential,Low skill
+47-5020,      Surface mining machine operators and earth drillers,—,
+47-5022,"        Excavating and loading machine and dragline operators, surface mining",High school diploma or equivalent,Low skill
+47-5023,"        Earth drillers, except oil and gas",High school diploma or equivalent,Low skill
+47-5032,"      Explosives workers, ordnance handling experts, and blasters",High school diploma or equivalent,Low skill
+47-5040,      Underground mining machine operators,—,
+47-5041,        Continuous mining machine operators,No formal educational credential,Low skill
+47-5043,"        Roof bolters, mining",High school diploma or equivalent,Low skill
+47-5044,"        Loading and moving machine operators, underground mining",No formal educational credential,Low skill
+47-5049,"        Underground mining machine operators, all other",No formal educational credential,Low skill
+47-5051,"      Rock splitters, quarry",No formal educational credential,Low skill
+47-5071,"      Roustabouts, oil and gas",No formal educational credential,Low skill
+47-5081,      Helpers--extraction workers,High school diploma or equivalent,Low skill
+47-5099,"      Extraction workers, all other",High school diploma or equivalent,Low skill
+49-0000,"  Installation, maintenance, and repair occupations",—,
+49-1000,"    Supervisors of installation, maintenance, and repair workers",—,
+49-1011,"      First-line supervisors of mechanics, installers, and repairers",High school diploma or equivalent,Low skill
+49-2000,"    Electrical and electronic equipment mechanics, installers, and repairers",—,
+49-2011,"      Computer, automated teller, and office machine repairers","Some college, no degree",Middle skill
+49-2020,      Radio and telecommunications equipment installers and repairers,—,
+49-2021,"        Radio, cellular, and tower equipment installers and repairers",Associate's degree,Middle skill
+49-2022,"        Telecommunications equipment installers and repairers, except line installers",Postsecondary nondegree award,Middle skill
+49-2090,"      Miscellaneous electrical and electronic equipment mechanics, installers, and repairers",—,
+49-2091,        Avionics technicians,Postsecondary nondegree award,Middle skill
+49-2092,"        Electric motor, power tool, and related repairers",High school diploma or equivalent,Low skill
+49-2093,"        Electrical and electronics installers and repairers, transportation equipment",Postsecondary nondegree award,Middle skill
+49-2094,"        Electrical and electronics repairers, commercial and industrial equipment",Postsecondary nondegree award,Middle skill
+49-2095,"        Electrical and electronics repairers, powerhouse, substation, and relay",Postsecondary nondegree award,Middle skill
+49-2096,"        Electronic equipment installers and repairers, motor vehicles",High school diploma or equivalent,Low skill
+49-2097,        Audiovisual equipment installers and repairers,Postsecondary nondegree award,Middle skill
+49-2098,        Security and fire alarm systems installers,High school diploma or equivalent,Low skill
+49-3000,"    Vehicle and mobile equipment mechanics, installers, and repairers",—,
+49-3011,      Aircraft mechanics and service technicians,Postsecondary nondegree award,Middle skill
+49-3020,      Automotive technicians and repairers,—,
+49-3021,        Automotive body and related repairers,High school diploma or equivalent,Low skill
+49-3022,        Automotive glass installers and repairers,High school diploma or equivalent,Low skill
+49-3023,        Automotive service technicians and mechanics,Postsecondary nondegree award,Middle skill
+49-3031,      Bus and truck mechanics and diesel engine specialists,High school diploma or equivalent,Low skill
+49-3040,      Heavy vehicle and mobile equipment service technicians and mechanics,—,
+49-3041,        Farm equipment mechanics and service technicians,High school diploma or equivalent,Low skill
+49-3042,"        Mobile heavy equipment mechanics, except engines",High school diploma or equivalent,Low skill
+49-3043,        Rail car repairers,High school diploma or equivalent,Low skill
+49-3050,      Small engine mechanics,—,
+49-3051,        Motorboat mechanics and service technicians,High school diploma or equivalent,Low skill
+49-3052,        Motorcycle mechanics,Postsecondary nondegree award,Middle skill
+49-3053,        Outdoor power equipment and other small engine mechanics,High school diploma or equivalent,Low skill
+49-3090,"      Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",—,
+49-3091,        Bicycle repairers,High school diploma or equivalent,Low skill
+49-3092,        Recreational vehicle service technicians,High school diploma or equivalent,Low skill
+49-3093,        Tire repairers and changers,High school diploma or equivalent,Low skill
+49-9000,"    Other installation, maintenance, and repair occupations",—,
+49-9010,      Control and valve installers and repairers,—,
+49-9011,        Mechanical door repairers,High school diploma or equivalent,Low skill
+49-9012,"        Control and valve installers and repairers, except mechanical door",High school diploma or equivalent,Low skill
+49-9021,"      Heating, air conditioning, and refrigeration mechanics and installers",Postsecondary nondegree award,Middle skill
+49-9031,      Home appliance repairers,High school diploma or equivalent,Low skill
+49-9040,"      Industrial machinery installation, repair, and maintenance workers",—,
+49-9041,        Industrial machinery mechanics,High school diploma or equivalent,Low skill
+49-9043,"        Maintenance workers, machinery",High school diploma or equivalent,Low skill
+49-9044,        Millwrights,High school diploma or equivalent,Low skill
+49-9045,"        Refractory materials repairers, except brickmasons",High school diploma or equivalent,Low skill
+49-9050,      Line installers and repairers,—,
+49-9051,        Electrical power-line installers and repairers,High school diploma or equivalent,Low skill
+49-9052,        Telecommunications line installers and repairers,High school diploma or equivalent,Low skill
+49-9060,      Precision instrument and equipment repairers,—,
+49-9061,        Camera and photographic equipment repairers,High school diploma or equivalent,Low skill
+49-9062,        Medical equipment repairers,Associate's degree,Middle skill
+49-9063,        Musical instrument repairers and tuners,High school diploma or equivalent,Low skill
+49-9064,        Watch and clock repairers,High school diploma or equivalent,Low skill
+49-9069,"        Precision instrument and equipment repairers, all other",High school diploma or equivalent,Low skill
+49-9071,"      Maintenance and repair workers, general",High school diploma or equivalent,Low skill
+49-9081,      Wind turbine service technicians,Postsecondary nondegree award,Middle skill
+49-9090,"      Miscellaneous installation, maintenance, and repair workers",—,
+49-9091,"        Coin, vending, and amusement machine servicers and repairers",High school diploma or equivalent,Low skill
+49-9092,        Commercial divers,Postsecondary nondegree award,Middle skill
+49-9094,        Locksmiths and safe repairers,High school diploma or equivalent,Low skill
+49-9095,        Manufactured building and mobile home installers,High school diploma or equivalent,Low skill
+49-9096,        Riggers,High school diploma or equivalent,Low skill
+49-9097,        Signal and track switch repairers,High school diploma or equivalent,Low skill
+49-9098,"        Helpers--installation, maintenance, and repair workers",High school diploma or equivalent,Low skill
+49-9099,"        Installation, maintenance, and repair workers, all other",High school diploma or equivalent,Low skill
+51-0000,  Production occupations,—,
+51-1000,    Supervisors of production workers,—,
+51-1011,      First-line supervisors of production and operating workers,High school diploma or equivalent,Low skill
+51-2000,    Assemblers and fabricators,—,
+51-2011,"      Aircraft structure, surfaces, rigging, and systems assemblers",High school diploma or equivalent,Low skill
+51-2020,"      Electrical, electronics, and electromechanical assemblers",—,
+51-2021,"        Coil winders, tapers, and finishers",High school diploma or equivalent,Low skill
+51-2028,"        Electrical, electronic, and electromechanical assemblers, except coil winders, tapers, and finishers",High school diploma or equivalent,Low skill
+51-2031,      Engine and other machine assemblers,High school diploma or equivalent,Low skill
+51-2041,      Structural metal fabricators and fitters,High school diploma or equivalent,Low skill
+51-2051,      Fiberglass laminators and fabricators,High school diploma or equivalent,Low skill
+51-2061,      Timing device assemblers and adjusters,High school diploma or equivalent,Low skill
+51-2090,      Miscellaneous assemblers and fabricators,High school diploma or equivalent,Low skill
+51-3000,    Food processing workers,—,
+51-3011,      Bakers,No formal educational credential,Low skill
+51-3020,"      Butchers and other meat, poultry, and fish processing workers",—,
+51-3021,        Butchers and meat cutters,No formal educational credential,Low skill
+51-3022,"        Meat, poultry, and fish cutters and trimmers",No formal educational credential,Low skill
+51-3023,        Slaughterers and meat packers,No formal educational credential,Low skill
+51-3090,      Miscellaneous food processing workers,—,
+51-3091,"        Food and tobacco roasting, baking, and drying machine operators and tenders",No formal educational credential,Low skill
+51-3092,        Food batchmakers,High school diploma or equivalent,Low skill
+51-3093,        Food cooking machine operators and tenders,High school diploma or equivalent,Low skill
+51-3099,"        Food processing workers, all other",No formal educational credential,Low skill
+51-4000,    Metal workers and plastic workers,—,
+51-4020,"      Forming machine setters, operators, and tenders, metal and plastic",—,
+51-4021,"        Extruding and drawing machine setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4022,"        Forging machine setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4023,"        Rolling machine setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4030,"      Machine tool cutting setters, operators, and tenders, metal and plastic",—,
+51-4031,"        Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4032,"        Drilling and boring machine tool setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4033,"        Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4034,"        Lathe and turning machine tool setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4035,"        Milling and planing machine setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4041,      Machinists,High school diploma or equivalent,Low skill
+51-4050,"      Metal furnace operators, tenders, pourers, and casters",—,
+51-4051,        Metal-refining furnace operators and tenders,High school diploma or equivalent,Low skill
+51-4052,"        Pourers and casters, metal",High school diploma or equivalent,Low skill
+51-4060,"      Model makers and patternmakers, metal and plastic",—,
+51-4061,"        Model makers, metal and plastic",High school diploma or equivalent,Low skill
+51-4062,"        Patternmakers, metal and plastic",High school diploma or equivalent,Low skill
+51-4070,"      Molders and molding machine setters, operators, and tenders, metal and plastic",—,
+51-4071,        Foundry mold and coremakers,High school diploma or equivalent,Low skill
+51-4072,"        Molding, coremaking, and casting machine setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4081,"      Multiple machine tool setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4111,      Tool and die makers,Postsecondary nondegree award,Middle skill
+51-4120,"      Welding, soldering, and brazing workers",—,
+51-4121,"        Welders, cutters, solderers, and brazers",High school diploma or equivalent,Low skill
+51-4122,"        Welding, soldering, and brazing machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-4190,      Miscellaneous metal workers and plastic workers,—,
+51-4191,"        Heat treating equipment setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4192,"        Layout workers, metal and plastic",High school diploma or equivalent,Low skill
+51-4193,"        Plating machine setters, operators, and tenders, metal and plastic",High school diploma or equivalent,Low skill
+51-4194,"        Tool grinders, filers, and sharpeners",High school diploma or equivalent,Low skill
+51-4199,"        Metal workers and plastic workers, all other",High school diploma or equivalent,Low skill
+51-5100,    Printing workers,—,
+51-5111,      Prepress technicians and workers,Postsecondary nondegree award,Middle skill
+51-5112,      Printing press operators,High school diploma or equivalent,Low skill
+51-5113,      Print binding and finishing workers,High school diploma or equivalent,Low skill
+51-6000,"    Textile, apparel, and furnishings workers",—,
+51-6011,      Laundry and dry-cleaning workers,No formal educational credential,Low skill
+51-6021,"      Pressers, textile, garment, and related materials",No formal educational credential,Low skill
+51-6031,      Sewing machine operators,No formal educational credential,Low skill
+51-6040,      Shoe and leather workers,—,
+51-6041,        Shoe and leather workers and repairers,High school diploma or equivalent,Low skill
+51-6042,        Shoe machine operators and tenders,High school diploma or equivalent,Low skill
+51-6050,"      Tailors, dressmakers, and sewers",—,
+51-6051,"        Sewers, hand",No formal educational credential,Low skill
+51-6052,"        Tailors, dressmakers, and custom sewers",No formal educational credential,Low skill
+51-6060,"      Textile machine setters, operators, and tenders",—,
+51-6061,        Textile bleaching and dyeing machine operators and tenders,High school diploma or equivalent,Low skill
+51-6062,"        Textile cutting machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-6063,"        Textile knitting and weaving machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-6064,"        Textile winding, twisting, and drawing out machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-6090,"      Miscellaneous textile, apparel, and furnishings workers",—,
+51-6091,"        Extruding and forming machine setters, operators, and tenders, synthetic and glass fibers",High school diploma or equivalent,Low skill
+51-6092,        Fabric and apparel patternmakers,High school diploma or equivalent,Low skill
+51-6093,        Upholsterers,High school diploma or equivalent,Low skill
+51-6099,"        Textile, apparel, and furnishings workers, all other",High school diploma or equivalent,Low skill
+51-7000,    Woodworkers,—,
+51-7011,      Cabinetmakers and bench carpenters,High school diploma or equivalent,Low skill
+51-7021,      Furniture finishers,High school diploma or equivalent,Low skill
+51-7030,"      Model makers and patternmakers, wood",—,
+51-7031,"        Model makers, wood",High school diploma or equivalent,Low skill
+51-7032,"        Patternmakers, wood",High school diploma or equivalent,Low skill
+51-7040,"      Woodworking machine setters, operators, and tenders",—,
+51-7041,"        Sawing machine setters, operators, and tenders, wood",High school diploma or equivalent,Low skill
+51-7042,"        Woodworking machine setters, operators, and tenders, except sawing",High school diploma or equivalent,Low skill
+51-7099,"      Woodworkers, all other",High school diploma or equivalent,Low skill
+51-8000,    Plant and system operators,—,
+51-8010,"      Power plant operators, distributors, and dispatchers",—,
+51-8011,        Nuclear power reactor operators,High school diploma or equivalent,Low skill
+51-8012,        Power distributors and dispatchers,High school diploma or equivalent,Low skill
+51-8013,        Power plant operators,High school diploma or equivalent,Low skill
+51-8021,      Stationary engineers and boiler operators,High school diploma or equivalent,Low skill
+51-8031,      Water and wastewater treatment plant and system operators,High school diploma or equivalent,Low skill
+51-8090,      Miscellaneous plant and system operators,—,
+51-8091,        Chemical plant and system operators,High school diploma or equivalent,Low skill
+51-8092,        Gas plant operators,High school diploma or equivalent,Low skill
+51-8093,"        Petroleum pump system operators, refinery operators, and gaugers",High school diploma or equivalent,Low skill
+51-8099,"        Plant and system operators, all other",High school diploma or equivalent,Low skill
+51-9000,    Other production occupations,—,
+51-9010,"      Chemical processing machine setters, operators, and tenders",—,
+51-9011,        Chemical equipment operators and tenders,High school diploma or equivalent,Low skill
+51-9012,"        Separating, filtering, clarifying, precipitating, and still machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-9020,"      Crushing, grinding, polishing, mixing, and blending workers",—,
+51-9021,"        Crushing, grinding, and polishing machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-9022,"        Grinding and polishing workers, hand",No formal educational credential,Low skill
+51-9023,"        Mixing and blending machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-9030,      Cutting workers,—,
+51-9031,"        Cutters and trimmers, hand",No formal educational credential,Low skill
+51-9032,"        Cutting and slicing machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-9041,"      Extruding, forming, pressing, and compacting machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-9051,"      Furnace, kiln, oven, drier, and kettle operators and tenders",High school diploma or equivalent,Low skill
+51-9061,"      Inspectors, testers, sorters, samplers, and weighers",High school diploma or equivalent,Low skill
+51-9071,      Jewelers and precious stone and metal workers,High school diploma or equivalent,Low skill
+51-9080,      Dental and ophthalmic laboratory technicians and medical appliance technicians,—,
+51-9081,        Dental laboratory technicians,High school diploma or equivalent,Low skill
+51-9082,        Medical appliance technicians,High school diploma or equivalent,Low skill
+51-9083,        Ophthalmic laboratory technicians,High school diploma or equivalent,Low skill
+51-9111,      Packaging and filling machine operators and tenders,High school diploma or equivalent,Low skill
+51-9120,      Painting workers,—,
+51-9123,"        Painting, coating, and decorating workers",No formal educational credential,Low skill
+51-9124,"        Coating, painting, and spraying machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-9141,      Semiconductor processing technicians,High school diploma or equivalent,Low skill
+51-9151,      Photographic process workers and processing machine operators,High school diploma or equivalent,Low skill
+51-9160,      Computer numerically controlled tool operators and programmers,—,
+51-9161,        Computer numerically controlled tool operators,High school diploma or equivalent,Low skill
+51-9162,        Computer numerically controlled tool programmers,Postsecondary nondegree award,Middle skill
+51-9190,      Miscellaneous production workers,—,
+51-9191,        Adhesive bonding machine operators and tenders,High school diploma or equivalent,Low skill
+51-9192,"        Cleaning, washing, and metal pickling equipment operators and tenders",High school diploma or equivalent,Low skill
+51-9193,        Cooling and freezing equipment operators and tenders,High school diploma or equivalent,Low skill
+51-9194,        Etchers and engravers,High school diploma or equivalent,Low skill
+51-9195,"        Molders, shapers, and casters, except metal and plastic",High school diploma or equivalent,Low skill
+51-9196,"        Paper goods machine setters, operators, and tenders",High school diploma or equivalent,Low skill
+51-9197,        Tire builders,High school diploma or equivalent,Low skill
+51-9198,        Helpers--production workers,High school diploma or equivalent,Low skill
+51-9199,"        Production workers, all other",High school diploma or equivalent,Low skill
+53-0000,  Transportation and material moving occupations,—,
+53-1000,    Supervisors of transportation and material moving workers,—,
+53-1041,      Aircraft cargo handling supervisors,High school diploma or equivalent,Low skill
+53-1047,"      First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors",High school diploma or equivalent,Low skill
+53-2000,    Air transportation workers,—,
+53-2010,      Aircraft pilots and flight engineers,—,
+53-2011,"        Airline pilots, copilots, and flight engineers",Bachelor's degree,High skill
+53-2012,        Commercial pilots,Postsecondary nondegree award,Middle skill
+53-2020,      Air traffic controllers and airfield operations specialists,—,
+53-2021,        Air traffic controllers,Associate's degree,Middle skill
+53-2022,        Airfield operations specialists,High school diploma or equivalent,Low skill
+53-2031,      Flight attendants,High school diploma or equivalent,Low skill
+53-3000,    Motor vehicle operators,—,
+53-3011,"      Ambulance drivers and attendants, except emergency medical technicians",High school diploma or equivalent,Low skill
+53-3030,      Driver/sales workers and truck drivers,—,
+53-3031,        Driver/sales workers,High school diploma or equivalent,Low skill
+53-3032,        Heavy and tractor-trailer truck drivers,Postsecondary nondegree award,Middle skill
+53-3033,        Light truck drivers,High school diploma or equivalent,Low skill
+53-3050,      Passenger vehicle drivers,—,
+53-3051,"        Bus drivers, school",High school diploma or equivalent,Low skill
+53-3052,"        Bus drivers, transit and intercity",High school diploma or equivalent,Low skill
+53-3053,        Shuttle drivers and chauffeurs,No formal educational credential,Low skill
+53-3054,        Taxi drivers,No formal educational credential,Low skill
+53-3099,"      Motor vehicle operators, all other",No formal educational credential,Low skill
+53-4000,    Rail transportation workers,—,
+53-4010,      Locomotive engineers and operators,—,
+53-4011,        Locomotive engineers,High school diploma or equivalent,Low skill
+53-4013,"        Rail yard engineers, dinkey operators, and hostlers",High school diploma or equivalent,Low skill
+53-4022,"      Railroad brake, signal, and switch operators and locomotive firers",High school diploma or equivalent,Low skill
+53-4031,      Railroad conductors and yardmasters,High school diploma or equivalent,Low skill
+53-4041,      Subway and streetcar operators,High school diploma or equivalent,Low skill
+53-4099,"      Rail transportation workers, all other",High school diploma or equivalent,Low skill
+53-5000,    Water transportation workers,—,
+53-5011,      Sailors and marine oilers,No formal educational credential,Low skill
+53-5020,      Ship and boat captains and operators,—,
+53-5021,"        Captains, mates, and pilots of water vessels",Postsecondary nondegree award,Middle skill
+53-5022,        Motorboat operators,Postsecondary nondegree award,Middle skill
+53-5031,      Ship engineers,Postsecondary nondegree award,Middle skill
+53-6000,    Other transportation workers,—,
+53-6011,      Bridge and lock tenders,High school diploma or equivalent,Low skill
+53-6021,      Parking attendants,No formal educational credential,Low skill
+53-6030,      Transportation service attendants,—,
+53-6031,        Automotive and watercraft service attendants,No formal educational credential,Low skill
+53-6032,        Aircraft service attendants,High school diploma or equivalent,Low skill
+53-6041,      Traffic technicians,High school diploma or equivalent,Low skill
+53-6051,      Transportation inspectors,High school diploma or equivalent,Low skill
+53-6061,      Passenger attendants,High school diploma or equivalent,Low skill
+53-6099,"      Transportation workers, all other",High school diploma or equivalent,Low skill
+53-7000,    Material moving workers,—,
+53-7011,      Conveyor operators and tenders,No formal educational credential,Low skill
+53-7021,      Crane and tower operators,High school diploma or equivalent,Low skill
+53-7031,      Dredge operators,High school diploma or equivalent,Low skill
+53-7041,      Hoist and winch operators,No formal educational credential,Low skill
+53-7051,      Industrial truck and tractor operators,No formal educational credential,Low skill
+53-7060,      Laborers and material movers,—,
+53-7061,        Cleaners of vehicles and equipment,No formal educational credential,Low skill
+53-7062,"        Laborers and freight, stock, and material movers, hand",No formal educational credential,Low skill
+53-7063,        Machine feeders and offbearers,No formal educational credential,Low skill
+53-7064,"        Packers and packagers, hand",No formal educational credential,Low skill
+53-7065,        Stockers and order fillers,No formal educational credential,Low skill
+53-7070,      Pumping station operators,—,
+53-7071,        Gas compressor and gas pumping station operators,High school diploma or equivalent,Low skill
+53-7072,"        Pump operators, except wellhead pumpers",High school diploma or equivalent,Low skill
+53-7073,        Wellhead pumpers,High school diploma or equivalent,Low skill
+53-7081,      Refuse and recyclable material collectors,No formal educational credential,Low skill
+53-7121,"      Tank car, truck, and ship loaders",No formal educational credential,Low skill
+53-7199,"      Material moving workers, all other",No formal educational credential,Low skill
