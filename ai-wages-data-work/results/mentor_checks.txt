@@ -1,0 +1,48 @@
+CHECK 1: SKILL TIERS (BLS typical education needed for entry)
+Jobs in the 2022-2025 comparison: 790 | with a skill tier: 790
+Jobs in the four AI groups with no education level in Table 1.2: Legislators
+
+Jobs per AI group and skill tier:
+TIER                         Low skill  Middle skill  High skill
+AI_GROUP                                                        
+automation-heavy (coworker)         45            27          57
+middle                              35            15          75
+assistance-heavy (copilot)          23             9          79
+little or no AI use                329            55          41
+
+Mean change in pay gap (%) by AI group and skill tier:
+TIER                         Low skill  Middle skill  High skill
+AI_GROUP                                                        
+automation-heavy (coworker)      -2.99         -1.65       -5.43
+middle                           -5.17         -5.55       -4.63
+assistance-heavy (copilot)       -7.69         -3.52       -6.12
+little or no AI use              -3.89         -6.62       -3.73
+
+Coworker minus copilot within each skill tier (Welch t-test):
+  Low skill: 4.70 percentage points (coworker n = 45, copilot n = 23), p = 0.070
+  Middle skill: 1.87 percentage points (coworker n = 27, copilot n = 9), p = 0.436
+  High skill: 0.69 percentage points (coworker n = 57, copilot n = 79), p = 0.657
+Coworker minus copilot, comparing only jobs in the same skill tier: 1.94 percentage points (robust SE 1.20), p = 0.107, n = 240
+
+CHECK 2: INDUSTRIES (OEWS national by industry, each job's pay gap inside each industry)
+Each job-by-industry cell is one observation. Cells with a capped or missing wage in either year are left out.
+
+By sector: 20 industries, 7388 job-by-industry cells, 817 jobs
+  automation-heavy (coworker): 1449 cells, mean change in pay gap -4.99%
+  middle: 1325 cells, mean change in pay gap -4.72%
+  assistance-heavy (copilot): 997 cells, mean change in pay gap -4.78%
+  little or no AI use: 3617 cells, mean change in pay gap -3.65%
+  Coworker minus copilot, comparing cells in the same industry: -0.10 percentage points (SE 1.02, clustered by job), p = 0.925, cells = 2446, jobs = 255
+  Same jobs as the main comparison, each job counted once:
+    national pay gap (main measure): coworker minus copilot = 2.45 percentage points (coworker n = 129, copilot n = 111), p = 0.040
+    average pay gap inside its industries: coworker minus copilot = -0.06 percentage points (coworker n = 129, copilot n = 111), p = 0.962
+
+By 3-digit industry: 85 industries, 15843 job-by-industry cells, 817 jobs
+  automation-heavy (coworker): 3373 cells, mean change in pay gap -4.80%
+  middle: 3237 cells, mean change in pay gap -3.47%
+  assistance-heavy (copilot): 2083 cells, mean change in pay gap -3.49%
+  little or no AI use: 7150 cells, mean change in pay gap -3.85%
+  Coworker minus copilot, comparing cells in the same industry: -1.21 percentage points (SE 0.80, clustered by job), p = 0.131, cells = 5456, jobs = 255
+  Same jobs as the main comparison, each job counted once:
+    national pay gap (main measure): coworker minus copilot = 2.45 percentage points (coworker n = 129, copilot n = 111), p = 0.040
+    average pay gap inside its industries: coworker minus copilot = -0.92 percentage points (coworker n = 129, copilot n = 111), p = 0.391
