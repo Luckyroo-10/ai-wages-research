@@ -1,0 +1,25 @@
+1. BEFORE CHATGPT: change in pay gap, May 2019 to May 2022
+Jobs with a pay gap in both years: 727 of 830
+  automation-heavy (coworker): 116 jobs, mean change -7.93%
+  middle: 114 jobs, mean change -7.12%
+  assistance-heavy (copilot): 101 jobs, mean change -6.86%
+  little or no AI use: 396 jobs, mean change -8.59%
+  2019 to 2022: coworker minus copilot = -1.07 percentage points (coworker n = 116, copilot n = 101), Welch p = 0.450
+
+2. SAME JOBS BEFORE AND AFTER CHATGPT (pay gap published in 2019, 2022 and 2025)
+Jobs: 726
+  automation-heavy (coworker): 116 jobs, before -7.93%, after -3.53%
+  middle: 113 jobs, before -7.38%, after -4.83%
+  assistance-heavy (copilot): 101 jobs, before -6.86%, after -6.10%
+  little or no AI use: 396 jobs, before -8.59%, after -4.20%
+  Before (2019 to 2022): coworker minus copilot = -1.07 percentage points (coworker n = 116, copilot n = 101), Welch p = 0.450
+  After (2022 to 2025): coworker minus copilot = 2.57 percentage points (coworker n = 116, copilot n = 101), Welch p = 0.047
+  Change from before to after (after minus before): coworker minus copilot = 3.64 percentage points (coworker n = 116, copilot n = 101), Welch p = 0.112
+
+3. YEAR BY YEAR: average pay gap compared with 2022 (percent), same jobs in every year
+Jobs with a pay gap in every one of 2019, 2021, 2022, 2023, 2024, 2025: 717
+                                       2019  2021  2022  2023  2024  2025
+automation-heavy (coworker) (n = 114)  7.93  1.24   0.0 -2.00 -2.38 -3.67
+middle (n = 110)                       7.51  2.37   0.0 -2.00 -2.39 -4.72
+assistance-heavy (copilot) (n = 99)    7.07  1.84   0.0 -1.63 -2.98 -6.07
+little or no AI use (n = 394)          8.85  0.69   0.0 -2.60 -2.91 -4.15
