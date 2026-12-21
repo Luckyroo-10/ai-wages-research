@@ -10,6 +10,8 @@ Saul Martinez's independent research project. This repository holds the data, th
 
 Pay gaps (90th ÷ 10th percentile wage) shrank in all four groups from 2022 to 2025. Nationally, they shrank least in coworker jobs (−3.79%) and most in copilot jobs (−6.23%), a difference of 2.45 percentage points (Welch t-test, p = 0.040).
 
+- Before ChatGPT (2019 to 2022), there was no such difference: −1.07 points (p = 0.450)
+
 The difference weakens in later checks and disappears within industries:
 
 - Using the 75th percentile instead of the 90th: 1.88 points (p = 0.074)
