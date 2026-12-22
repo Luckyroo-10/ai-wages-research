@@ -6,29 +6,42 @@ Saul Martinez's independent research project. This repository holds the data, th
 
 **Theory tested:** Ide and Talamàs (2025), "Artificial Intelligence in the Knowledge Economy," *Journal of Political Economy* 133(12).
 
-## Main result so far
+## Main result
 
 Pay gaps (90th ÷ 10th percentile wage) shrank in all four groups from 2022 to 2025. Nationally, they shrank least in coworker jobs (−3.79%) and most in copilot jobs (−6.23%), a difference of 2.45 percentage points (Welch t-test, p = 0.040).
 
-- Before ChatGPT (2019 to 2022), there was no such difference: −1.07 points (p = 0.450)
-
-The difference weakens in later checks and disappears within industries:
-
-- Using the 75th percentile instead of the 90th: 1.88 points (p = 0.074)
-- Comparing only jobs with the same education level (BLS skill tiers): 1.94 points (p = 0.107)
-- Comparing pay gaps inside the same industry: −0.06 points (p = 0.962)
-
-So the national pattern seems to come from pay differences between industries, not from AI changing pay ladders inside workplaces. Every test is in `results/tests.txt` and `results/mentor_checks.txt`.
-
 ![Change in pay gap by AI group](ai-wages-data-work/results/pay_gap_change_by_group.png)
+
+## Checks
+
+| Check | Coworker minus copilot | p-value |
+|---|---|---|
+| Main result: national, 2022 to 2025 | +2.45 | 0.040 |
+| Halves instead of thirds | +1.74 | 0.046 |
+| Weighted by number of workers | +2.48 | 0.190 |
+| 75th percentile instead of 90th | +1.88 | 0.074 |
+| Same skill tier (BLS education) | +1.94 | 0.107 |
+| Inside the same industry | −0.06 | 0.962 |
+| Before ChatGPT, 2019 to 2022 | −1.07 | 0.450 |
+| New Mexico, 2022 to 2025 | −4.26 | 0.202 |
+
+## Before and after ChatGPT
+
+Coworker and copilot pay gaps moved together from 2019 through 2024 and split in 2025. On the same 726 jobs, the difference was −1.07 points before ChatGPT (p = 0.450) and +2.57 points after (p = 0.047). The change from before to after (3.64 points) is not statistically clear (p = 0.112).
+
+![Pay gap by year](ai-wages-data-work/results/pay_gap_by_year.png)
+
+## What it means
+
+The national pattern fits the theory and appears only after ChatGPT. It holds when jobs are split into halves instead of thirds. But it is not strong: it weakens after accounting for skill level, and it disappears inside industries and in New Mexico. The national pattern seems to come from pay differences between industries, not from AI changing pay ladders inside workplaces. The evidence that AI caused it is weak.
 
 ## Where things are
 
 Everything is in the [ai-wages-data-work](ai-wages-data-work) folder:
 
 - [START_HERE.md](ai-wages-data-work/START_HERE.md): what each file is and how to rebuild everything
-- [scripts](ai-wages-data-work/scripts): the Python code, run in order 1 to 6
+- [scripts](ai-wages-data-work/scripts): the Python code, run in order 1 to 9
 - [data](ai-wages-data-work/data): the finished datasets
-- [results](ai-wages-data-work/results): group results, every test, the mentor's checks, and the figure
+- [results](ai-wages-data-work/results): every test result and both figures
 
-All data is real, published data from BLS and Anthropic. The data was built in Python
+All data is real, published data from BLS and Anthropic. The data was built in Python 
