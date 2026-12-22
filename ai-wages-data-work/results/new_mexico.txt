@@ -1,0 +1,19 @@
+Jobs in the four AI groups found in the New Mexico files: 695
+
+NEW MEXICO, 2022 TO 2025: 572 jobs with a New Mexico pay gap in both years
+  automation-heavy (coworker): 97 jobs, mean change -8.43%
+  middle: 113 jobs, mean change -4.93%
+  assistance-heavy (copilot): 90 jobs, mean change -4.17%
+  little or no AI use: 272 jobs, mean change -3.75%
+  New Mexico: coworker minus copilot = -4.26 percentage points (coworker n = 97, copilot n = 90), Welch p = 0.202
+  Same 563 jobs, national pay gaps instead (for comparison):
+  National: coworker minus copilot = 1.13 percentage points (coworker n = 97, copilot n = 86), Welch p = 0.324
+
+NEW MEXICO, 2022 TO 2024: 571 jobs with a New Mexico pay gap in both years
+  automation-heavy (coworker): 99 jobs, mean change -5.99%
+  middle: 114 jobs, mean change -2.87%
+  assistance-heavy (copilot): 90 jobs, mean change -2.78%
+  little or no AI use: 268 jobs, mean change -2.42%
+  New Mexico: coworker minus copilot = -3.21 percentage points (coworker n = 99, copilot n = 90), Welch p = 0.316
+  Same 561 jobs, national pay gaps instead (for comparison):
+  National: coworker minus copilot = 0.86 percentage points (coworker n = 98, copilot n = 87), Welch p = 0.482
