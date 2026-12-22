@@ -1,0 +1,12 @@
+1. HALVES INSTEAD OF THIRDS
+AI-using jobs split at the median automation share (0.374), over the 391 AI-using jobs
+  more automation half: 194 jobs, mean change in pay gap -4.09%
+  more assistance half: 171 jobs, mean change in pay gap -5.84%
+  More-automation half minus more-assistance half = 1.74 percentage points, Welch p = 0.046
+
+2. WEIGHTED BY NUMBER OF WORKERS (May 2022 employment)
+  automation-heavy (coworker): 129 jobs, 33.7 million workers, weighted mean change -4.36% (unweighted -3.79%)
+  middle: 125 jobs, 25.9 million workers, weighted mean change -4.43% (unweighted -4.89%)
+  assistance-heavy (copilot): 111 jobs, 24.9 million workers, weighted mean change -6.84% (unweighted -6.23%)
+  little or no AI use: 425 jobs, 58.6 million workers, weighted mean change -3.20% (unweighted -4.23%)
+  Coworker minus copilot, weighted by workers: 2.48 percentage points (robust SE 1.89), p = 0.190, n = 240
