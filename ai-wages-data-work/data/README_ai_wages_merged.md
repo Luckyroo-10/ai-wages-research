@@ -53,4 +53,5 @@ New Mexico rows from the BLS OEWS state files for May 2022 to May 2025, one row 
 - Occupations with little AI use have noisy automation shares.
 - When BLS caps high wages, the pay gap for top-paid jobs (lawyers, doctors) is missing. The 75th-to-25th percentile ratio is a backup measure.
 - May 2020 is distorted by COVID job losses.
+- BLS does not encourage using this survey to track changes over time. Each estimate pools three years of data, so changes show up slowly. BLS also changed its estimation method in May 2021, so 2019 and 2020 are not directly comparable with later years. See https://www.bls.gov/oes/oes_ques.htm.
 - BLS stopped capping high wages in the May 2025 national file, so 2025 top-end wages aren't directly comparable with earlier capped years. Use only jobs with a pay gap in both years being compared.

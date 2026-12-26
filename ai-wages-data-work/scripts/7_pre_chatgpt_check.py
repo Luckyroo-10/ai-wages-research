@@ -73,4 +73,38 @@ say(pd.DataFrame(rows).T.to_string())
 
 with open(os.path.join(out, "pre_chatgpt_check.txt"), "w") as f:
     f.write("\n".join(lines) + "\n")
-print("\nWrote pre_chatgpt_check.txt to", out)
+
+# 4. Figure: the year-by-year table as a line graph, with 95% confidence bands for coworker and copilot
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+plt.rcParams.update({"font.size": 10, "axes.titlesize": 10, "axes.labelsize": 10, "xtick.labelsize": 8,
+                     "ytick.labelsize": 8, "axes.spines.top": False, "axes.spines.right": False,
+                     "axes.titlelocation": "left", "savefig.dpi": 400, "savefig.bbox": "tight"})
+labels = {order[0]: "Coworker", order[1]: "Middle", order[2]: "Copilot", order[3]: "Little or no AI use"}
+colors = {order[0]: "#C25E00", order[1]: "#6E6E6E", order[2]: "#1F6FB4", order[3]: "#8C8C8C"}
+text_col = {order[0]: "#A34F00", order[1]: "#555555", order[2]: "#1F6FB4", order[3]: "#767676"}
+label_y = {order[0]: -3.15, order[3]: -4.1, order[1]: -5.05, order[2]: -6.1}
+fig, ax = plt.subplots(figsize=(6.3, 3.6))
+ax.axhline(0, color="#B0B0B0", lw=0.8, zorder=0)
+ax.axvline(2022.5, color="#6B6B6B", lw=1, ls="--", zorder=0)
+ax.text(2022.56, 9.3, "ChatGPT released\n(Nov 2022)", fontsize=8, color="#6B6B6B", va="top", ha="left")
+for g in [order[3], order[1], order[0], order[2]]:
+    v = yy[yy.AI_GROUP == g]
+    rel = np.column_stack([100 * (np.log(v[f"RATIO_90_10_{y}"]) - np.log(v.RATIO_90_10_2022)) for y in years])
+    mean, se = rel.mean(0), rel.std(0, ddof=1) / np.sqrt(len(v))
+    focal = g in (order[0], order[2])
+    if focal:
+        ax.fill_between(years, mean - 1.96 * se, mean + 1.96 * se, color=colors[g], alpha=0.14, lw=0)
+    lw = 2.2 if focal else 1.2
+    ax.plot(years[:2], mean[:2], color=colors[g], lw=lw, ls=":", zorder=3 if focal else 2)  # 2020 is left out
+    ax.plot(years[1:], mean[1:], color=colors[g], lw=lw, marker="o", ms=4.5 if focal else 3.2, zorder=3 if focal else 2)
+    ax.text(2025.12, label_y[g], labels[g], color=text_col[g], fontsize=9, va="center", ha="left",
+            fontweight="bold" if focal else "normal")
+ax.set_xticks(years)
+ax.set_xlim(2018.8, 2025.1)
+ax.set_ylabel("Pay gap compared with 2022 (%)\n(90th ÷ 10th percentile wage)")
+ax.set_title("Coworker and copilot pay gaps moved together until 2024, then split in 2025")
+fig.savefig(os.path.join(out, "pay_gap_by_year.png"))
+plt.close(fig)
+print("\nWrote pre_chatgpt_check.txt and pay_gap_by_year.png to", out)

@@ -6,6 +6,8 @@ Saul Martinez's independent research project. This repository holds the data, th
 
 **Theory tested:** Ide and Talamàs (2025), "Artificial Intelligence in the Knowledge Economy," *Journal of Political Economy* 133(12).
 
+**The two groups:** "Coworker" jobs are the third of AI-using jobs with the highest automation share. "Copilot" jobs are the third with the lowest. The names are relative: automation is more than half of AI use in 50 of the 130 coworker jobs.
+
 ## Main result
 
 Pay gaps (90th ÷ 10th percentile wage) shrank in all four groups from 2022 to 2025. Nationally, they shrank least in coworker jobs (−3.79%) and most in copilot jobs (−6.23%), a difference of 2.45 percentage points (Welch t-test, p = 0.040).
@@ -29,6 +31,8 @@ Pay gaps (90th ÷ 10th percentile wage) shrank in all four groups from 2022 to 2
 
 Coworker and copilot pay gaps moved together from 2019 through 2024 and split in 2025. On the same 726 jobs, the difference was −1.07 points before ChatGPT (p = 0.450) and +2.57 points after (p = 0.047). The change from before to after (3.64 points) is not statistically clear (p = 0.112).
 
+**Limit:** BLS [does not encourage](https://www.bls.gov/oes/oes_ques.htm) comparing this survey across years, because each estimate pools three years of data. It also changed its method in May 2021, so part of the drop from 2019 to 2022 may come from the new method. The comparison between coworker and copilot jobs uses the same survey and years for both groups.
+
 ![Pay gap by year](ai-wages-data-work/results/pay_gap_by_year.png)
 
 ## What it means
@@ -44,4 +48,4 @@ Everything is in the [ai-wages-data-work](ai-wages-data-work) folder:
 - [data](ai-wages-data-work/data): the finished datasets
 - [results](ai-wages-data-work/results): every test result and both figures
 
-All data is real, published data from BLS and Anthropic. The data was built in Python 
+All data is real, published data from BLS and Anthropic. The data was built in Python with help from Claude.

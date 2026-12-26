@@ -3,10 +3,10 @@
 Run after scripts 1 to 4:
     python3 5_compare_groups.py ../output ../results
 
-The first folder must hold ai_wages_merged.csv. The second folder gets:
+The first folder must hold ai_wages_merged.csv and oews_national_long.csv. The second folder gets:
     comparison_by_group.csv          average change in the pay gap per AI group, 2022-2025 and 2022-2024
     job_level_changes_2022_2025.csv  each job's change in pay gap and in entry-level, median and experienced pay
-    tests.txt                        coworker vs copilot tests and the robustness checks
+    tests.txt                        coworker vs copilot tests, the robustness checks, and the capped-wage check
     pay_gap_change_by_group.png      the figure
 
 How the change is measured: 100 x (ln(pay gap in the later year) - ln(pay gap in the earlier year)),
@@ -107,6 +107,39 @@ say(f"  Slope: +0.10 automation share -> {100 * 0.1 * beta[1]:.2f} percentage po
     f"(robust SE {100 * 0.1 * se[1]:.2f}), p = {p_slope:.3f}, n = {n}")
 rho, p_rho = stats.spearmanr(ai.AUTOMATION_SHARE, ai.d_gap)
 say(f"  Spearman rank correlation: {rho:.3f}, p = {p_rho:.3f}")
+
+# 3. Capped top wages. BLS shows "#" instead of a number when a wage is $239,200 a year or more, so those
+# jobs have no 90/10 pay gap. Nothing is estimated here: the check below uses only published BLS numbers.
+# (a) Which jobs are left out of the 2022-2025 comparison, by AI group
+left_out = d[~(d.RATIO_90_10_2022.notna() & d.RATIO_90_10_2025.notna())]
+cnt = left_out.AI_GROUP.value_counts().reindex(order).fillna(0).astype(int)
+tot = d.AI_GROUP.value_counts().reindex(order)
+say()
+say("Jobs left out of the 2022-2025 comparison (no pay gap in 2022 or 2025, mostly capped top wages):")
+for g in order:
+    say(f"  {g}: {cnt[g]} of {tot[g]} ({100 * cnt[g] / tot[g]:.1f}%)")
+
+# (b) The same comparison with the 75th percentile in place of the 90th (BLS caps it far less often)
+long = pd.read_csv(os.path.join(src, "oews_national_long.csv"))
+p75 = long[long.YEAR.isin([2022, 2025])].pivot_table(index="OCC_CODE", columns="YEAR", values="A_PCT75", aggfunc="first")
+p75.columns = [f"A_PCT75_{y}" for y in p75.columns]
+x75 = d.merge(p75.reset_index(), on="OCC_CODE", how="left")
+x75["gap75_2022"] = x75.A_PCT75_2022 / x75.A_PCT10_2022
+x75["gap75_2025"] = x75.A_PCT75_2025 / x75.A_PCT10_2025
+x75 = x75[x75.gap75_2022.notna() & x75.gap75_2025.notna()].copy()
+x75["d75"] = 100 * (np.log(x75.gap75_2025) - np.log(x75.gap75_2022))
+say()
+say(f"Check with the 75th / 10th percentile pay gap, 2022-2025 (jobs used = {len(x75)}):")
+for g in order:
+    v = x75[x75.AI_GROUP == g].d75
+    say(f"  {g}: {len(v)} jobs, mean change {v.mean():.2f}%")
+cw75, cp75 = x75[x75.AI_GROUP == order[0]].d75, x75[x75.AI_GROUP == order[2]].d75
+say(f"  Coworker minus copilot = {cw75.mean() - cp75.mean():.2f} percentage points, "
+    f"Welch p = {stats.ttest_ind(cw75, cp75, equal_var=False)[1]:.3f}")
+same = x75[x75.OCC_CODE.isin(main.OCC_CODE)]
+cw75s, cp75s = same[same.AI_GROUP == order[0]].d75, same[same.AI_GROUP == order[2]].d75
+say(f"  Same check on only the {len(same)} jobs in the main comparison: coworker minus copilot = "
+    f"{cw75s.mean() - cp75s.mean():.2f} percentage points, Welch p = {stats.ttest_ind(cw75s, cp75s, equal_var=False)[1]:.3f}")
 
 with open(os.path.join(out, "tests.txt"), "w") as f:
     f.write("\n".join(lines) + "\n")

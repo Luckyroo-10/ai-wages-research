@@ -26,8 +26,11 @@ Saul Martinez's research project. Everything needed to see or rebuild the data.
 | 4_build_new_mexico.py | Pulls New Mexico rows from the BLS state files |
 | 5_compare_groups.py | The main comparison: change in the pay gap by AI group, the coworker vs copilot tests, the robustness checks, and the figure |
 | 6_mentor_checks.py | The mentor's two checks: the comparison within skill tiers (BLS education) and within industries (OEWS by industry) |
+| 7_pre_chatgpt_check.py | Checks whether coworker and copilot jobs were already moving apart before ChatGPT (2019 to 2022), and the year-by-year pattern |
+| 8_new_mexico.py | The same coworker vs copilot comparison with New Mexico pay data |
+| 9_more_robustness.py | Two more checks: halves instead of thirds, and weighting jobs by number of workers |
 
-**results/**: what scripts 5 and 6 make
+**results/**: what scripts 5 to 9 make
 
 | File | What's inside |
 |---|---|
@@ -36,8 +39,12 @@ Saul Martinez's research project. Everything needed to see or rebuild the data.
 | tests.txt | Coworker vs copilot t-tests, rank test, trimmed means, automation-share slope, rank correlation |
 | pay_gap_change_by_group.png | The figure of the results |
 | mentor_checks.txt | Skill-tier check and industry check (script 6) |
+| pre_chatgpt_check.txt | Before vs after ChatGPT, and the year-by-year pay gaps (script 7) |
+| pay_gap_by_year.png | Line graph of the year-by-year pay gaps, 2019 to 2025 (script 7) |
+| new_mexico.txt | The comparison with New Mexico pay data (script 8) |
+| more_robustness.txt | Halves instead of thirds, and weighting by workers (script 9) |
 
-The scripts were tested: scripts 1 to 4 rebuild the files in data/ exactly, scripts 5 and 6 give the same numbers as the results reported in the project, and script 6 gives the same results whether it starts from the raw BLS files or from its saved files in data/.
+The scripts were tested: scripts 1 to 4 rebuild the files in data/ exactly, scripts 5 to 9 give the same numbers as the results reported in the project, and script 6 gives the same results whether it starts from the raw BLS files or from its saved files in data/.
 
 ## How to rebuild it on a Mac
 
@@ -62,12 +69,18 @@ The scripts were tested: scripts 1 to 4 rebuild the files in data/ exactly, scri
    python3 4_build_new_mexico.py ../inputs ../output
    python3 5_compare_groups.py ../output ../results
    python3 6_mentor_checks.py ../inputs ../output ../results
+   python3 7_pre_chatgpt_check.py ../output ../results
+   python3 8_new_mexico.py ../output ../results
+   python3 9_more_robustness.py ../output ../results
    ```
 
 To run only the comparisons on the finished data in this folder, skip steps 2 to 4 and run, from the `scripts` folder:
    ```
    python3 5_compare_groups.py ../data ../results
    python3 6_mentor_checks.py ../inputs ../data ../results
+   python3 7_pre_chatgpt_check.py ../data ../results
+   python3 8_new_mexico.py ../data ../results
+   python3 9_more_robustness.py ../data ../results
    ```
 (If the `inputs` folder doesn't have the raw files, script 6 uses its saved files in `data/`.)
 
